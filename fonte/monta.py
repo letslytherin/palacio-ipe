@@ -1,7 +1,7 @@
 """Junta tudo em um arquivo só, que abre sem internet: python -X utf8 monta.py"""
 import pathlib,re
 A=pathlib.Path(__file__).parent;le=lambda n:(A/n).read_text(encoding='utf-8');H=A/'historia'
-hist=['historia/config-edital.js','historia/personagens.js']+[f'historia/{f.name}' for f in sorted(H.glob('questoes*.js'))+sorted(H.glob('expediente*.js'))]+['historia/som.js']
+hist=['historia/config-edital.js','historia/personagens.js']+[f'historia/{f.name}' for f in sorted(H.glob('questoes*.js'))+sorted(H.glob('expediente*.js'))]+['historia/tutores.js','historia/som.js']
 js='\n'.join(le(n) for n in ['base.js','gente.js','fachada.js','andares.js','vida.js','jogo.js','palco.js','historia.js','app.js','inicio.js'])
 tx=[le(n) for n in hist]
 for j in tx+[js]: assert '</script' not in j

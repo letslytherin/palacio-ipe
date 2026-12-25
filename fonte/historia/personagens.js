@@ -42,6 +42,7 @@ amparo:{nome:'Amparo',cargo:'Limpeza, turno da noite',cor:'#5a4a8a',ap:{pele:'#6
 neide:{nome:'Neide',cargo:'Doceira',cor:'#b0543a',ap:{pele:'#b97a56',cab:'coque',corCab:'#4a3a34',camisa:'#f4d8c0',saia:'#a04a3a',calca:'#a04a3a',brinco:'#e2b05a',barriga:1.08}},
 jamile:{nome:'Jamile',cargo:'Filha de Neide',cor:'#2f6a8a',ap:{pele:'#b97a56',cab:'longo',corCab:'#1c1412',camisa:'#dfe6ea',casaco:'#2f6a8a',calca:'#33404a',oculos:'#2b2320'}},
 cl1:{nome:'Cliente',cargo:'',cor:'#666',ap:{pele:'#e0ad86',cab:'longo',corCab:'#7a4a28',camisa:'#d9b05a',calca:'#4a5668'}},
+olga:{nome:'Olga',cargo:'Cliente',cor:'#5a4a7a',ap:{pele:'#c98f68',cab:'cachos',corCab:'#3a2118',camisa:'#c98ab0',calca:'#3f4a66',brinco:1,rodas:1}},
 cl2:{nome:'Cliente',cargo:'',cor:'#666',ap:{pele:'#4f3021',cab:'raspado',corCab:'#15100e',camisa:'#8fb0a5',calca:'#4a4338',barriga:1.15}},
 cl3:{nome:'Cliente',cargo:'',cor:'#666',ap:{pele:'#a56b47',cab:'coque',corCab:'#8f8a84',camisa:'#c98a7a',saia:'#5a5a78',calca:'#5a5a78',alt:.93}},
 cl4:{nome:'Feirante',cargo:'',cor:'#666',ap:{pele:'#8a5638',cab:'curto',corCab:'#2a1a17',camisa:'#e8d9a8',casaco:'#7d9a5a',calca:'#5a4a3a'}},
