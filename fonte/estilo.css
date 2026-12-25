@@ -29,3 +29,5 @@ nav{display:flex;padding:5px;pointer-events:auto}nav button{display:flex;flex-di
 [data-app][hidden],#abapp[hidden]{display:none!important}.passos{margin:14px 0;padding-left:1.4em;font-size:20px;line-height:1.4}.passos li{margin:10px 0}.chama.app{background:#e6ecf8;border:1.5px solid #1d4aa8}
 #folha{z-index:20}#aviso{z-index:21}
 body.jogando #aviso{top:70px;bottom:auto}
+@media(max-width:640px){#abertura{background:linear-gradient(#0d215000 18%,#081536c4 44%,#081536f2 72%)}.bts button:not(#jogar){flex:1 1 40%}}
+@media(max-height:480px){#abertura{background:linear-gradient(90deg,#081536f0 20%,#0d2150b8 52%,#0d215000 86%)}}
