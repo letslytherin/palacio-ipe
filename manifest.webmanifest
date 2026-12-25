@@ -1,0 +1,18 @@
+{
+ "id": "./",
+ "name": "Palácio do Ipê",
+ "short_name": "Palácio do Ipê",
+ "description": "Jogo de estudo em 3D, sem ligação com o Banco do Brasil",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "lang": "pt-BR",
+ "background_color": "#0d2150",
+ "theme_color": "#1d4aa8",
+ "icons": [
+  {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+  {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+  {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+ ]
+}
