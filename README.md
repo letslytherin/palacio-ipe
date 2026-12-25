@@ -6,6 +6,7 @@ Jogo de estudo em 3D para Escriturário (Agente Comercial), com base no edital d
 - São 12 expedientes com 4 finais e 12 Casos do Palácio, três em cada sala, mais 8 Missões do Edital, e ainda 40 questões só de treino: 320 questões criadas para treino.
 - Três erros no mesmo tema chamam um tutor, com aula curta. São 43 aulas.
 - As missões têm escolhas de conduta, com advertência, suspensão e demissão. As faltas vêm do art. 482 da CLT.
+- O editor "Meu personagem" tem corpo, rosto, cabelo, roupa, acessórios e quatro visuais salvos (`fonte/visual.js`).
 - Fontes em `fonte`. Para montar: `python -X utf8 monta.py` dentro dessa pasta e depois copiar `palacio-ipe.html` para `index.html`.
 - As questões deste repositório são criadas para treino, não são de prova real. O jogo aceita um arquivo particular de questões reais, que não fica aqui.
 - O banco, a cidade e as pessoas são inventados. O jogo não tem ligação com o Banco do Brasil.
