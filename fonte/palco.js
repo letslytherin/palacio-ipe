@@ -8,7 +8,7 @@ const SENTA={'3.4,0.95':[-13.2,-13.68,180],'18.6,0.95':[-14.02,-3.16,180],'8.4,2
  '2.6,8.25':[6.85,-9.5,180],'6,8.25':[10.25,-9.5,180],'9.4,8.25':[13.65,-9.5,180],'14.6,11.65':[5.05,-10,-90,.54],'16.5,11.65':[5.05,-11.2,-90,.54],'18.4,11.65':[5.05,-13.65,-90,.54],'18.4,14.55':[5.05,-14.75,-90,.54],'8.4,22.12':[-2.6,6.22,0,.59],'14,22.12':[3,6.22,0,.59]};
 const ALVO={'8.2,1.4':[-.7,-22.3],'1.1,10.3':[6.7,-3.9],'2.6,8.1':[7.3,-10],'3.7,8.1':[8,-10],'17,8.1':[.9,-16.1],'8.4,22.7':[-2.6,6.6],'14,22.7':[3,6.6]};
 const K2=(x,z)=>(+(+x).toFixed(2))+','+(+(+z).toFixed(2));
-function lugarDe(x,z,g=0){const s=SENTA[K2(x,z)];if(s)return s.slice(0,3);const lim=(v,a,b)=>Math.max(a,Math.min(b,v));
+function lugarDe(x,z,g=0){if(x>500)return[x-1000,z,g];/* medida exata do prédio, usada nos Casos do Palácio */const s=SENTA[K2(x,z)];if(s)return s.slice(0,3);const lim=(v,a,b)=>Math.max(a,Math.min(b,v));
  if(z<4.5){if(x<7)return[-13.2-(x-3.4)*1.05,-13.7-(z-.95)*.95,g+180];if(x<14)return[(x-9.4)*1.1,z-23.1,g];return[-14.02-(x-18.6),-3.16-(z-.95)*.92,g+180];}
  if(z<12.5){if((x>=12.5&&z<10.3)||x>=13.3)return[lim(.9-(x-17),-3.9,3.7),lim(-14.66-(z-6.3),-18.4,-14.3),g+180];return[lim(x+4.7,6.3,15.4),lim(z-17.5,-11.7,-2.5),g];}
  if(z<15.5)return[(x-11)*.75,-.2+(z-12.5)*.55,g];if(z<19)return[(x-11)*.75,1.45+(z-15.5)*.6,g];return[lim(x-11,-9.6,9.6),z-15.8,g];}
@@ -19,7 +19,7 @@ function solto(x,z,de){/* não para em cima de outra pessoa */const O=Object.val
 const CAB_={trancas:'longo'};
 function veste(a){return{pele:a.pele,cab:CAB_[a.cab]||a.cab||'curto',corCab:a.corCab,casaco:a.casaco||(a.colete?'#3f6a55':a.camisa),camisa:a.casaco||a.colete?a.camisa:'#fdf6ea',calca:a.saia||a.calca,oculos:a.oculos||0,barba:a.barba||0,brinco:a.brinco?1:0,cracha:a.cracha?1:0,cintura:a.barriga||1,quadril:a.barriga?1+(a.barriga-1)*.6:1,ombro:a.larg||1,alt:a.alt||1,rodas:a.rodas,serio:a.serio,lenco:a.cracha?'#f7c81e':a.brinco?'#e7b7a2':a.camisa};}
 function boneco(id,ap){if(guardados[id])return guardados[id];QL=.8;const p=pessoa(veste(ap));QL=1;return guardados[id]=p;}
-function poe(id,ap,x,z,g=0,o={}){const s=o.senta&&SENTA[K2(x,z)],q=lugarDe(x,z,g);let a=atores[id];
+function poe(id,ap,x,z,g=0,o={}){const s=o.alt?[x-1000,z,g,o.alt]:o.senta&&SENTA[K2(x,z)],q=lugarDe(x,z,g);let a=atores[id];
  if(!a){const p=id==='eu'?eu:boneco(id,ap);a=atores[id]={id,p,g:p,ap,rota:null,gir:0,des:Math.random()*9};if(id!=='eu')cena.add(p);}
  a.fim&&a.fim();a.rota=null;if(id==='eu')S.rota=null;const u=a.p.userData;a.senta=!!s||!!ap.rodas;if(u.senta&&!a.senta)dePe(a.p);u.senta=a.senta?(s&&s[3])||.57:0;u.v=0;
  let[X,Z,G]=q;if(!a.senta)[X,Z]=solto(X,Z,id);a.p.position.set(X,0,Z);a.p.visible=true;a.gir=G*Math.PI/180;a.p.rotation.set(0,a.gir,0);a.rotina=o.rotina?o.rotina.map(r=>lugarDe(...r)):null;a.prox=4+Math.random()*6;a.o0=[x,z,g,o];lista();pessoas();return a;}

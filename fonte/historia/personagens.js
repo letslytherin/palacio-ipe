@@ -26,6 +26,10 @@ bia:{nome:'Bia',cargo:'Irmã de Caio',cor:'#8a4a5a',ap:{pele:'#d9a27a',cab:'coqu
 helena:{nome:'Helena Prates',cargo:'Ouvidoria',cor:'#3a4a5a',ap:{pele:'#e0ad86',cab:'curto',corCab:'#8f8a84',camisa:'#dfe6ea',casaco:'#3a4a5a',calca:'#2c313c',oculos:'#3a4a5a',brinco:'#e8e0d0'}},
 norma:{nome:'Norma',cargo:'Procura uma aliança',cor:'#6a5a4a',ap:{pele:'#c98f68',cab:'coque',corCab:'#cfcac0',camisa:'#b8a890',saia:'#5a4a42',calca:'#5a4a42',alt:.94}},
 lauro:{nome:'Lauro',cargo:'Direção regional',cor:'#3d3d4a',ap:{pele:'#d9a27a',cab:'curto',corCab:'#6a645c',camisa:'#f0ece0',casaco:'#3d3d4a',calca:'#2f2f3a',alt:1.03}},
+zuleide:{nome:'Zuleide',cargo:'Diretora da escola',cor:'#2f6a4a',ap:{pele:'#8a5638',cab:'black',corCab:'#8f8a84',camisa:'#f4ead4',casaco:'#2f7a5a',calca:'#33404a',oculos:'#2b2320',brinco:'#e2b05a',alt:.97}},
+tonho:{nome:'Tonho',cargo:'Sanfoneiro',cor:'#8a4a2a',ap:{pele:'#a56b47',cab:'curto',corCab:'#1c1412',barba:'#1c1412',camisa:'#d9705a',casaco:'#6a4a2a',calca:'#39485a',barriga:1.12}},
+nanda:{nome:'Nanda',cargo:'Filha de seu Abel',cor:'#5a4a8a',ap:{pele:'#e0ad86',cab:'longo',corCab:'#3a2219',camisa:'#e8e0f0',casaco:'#5a4a8a',calca:'#2f2a35'}},
+davi:{nome:'Davi',cargo:'Filho de seu Abel',cor:'#3a6a7a',ap:{pele:'#e0ad86',cab:'cachos',corCab:'#3a2219',barba:'#3a2219',camisa:'#8fb0a5',calca:'#4a4338',oculos:'#2b2320',alt:1.05}},
 cl1:{nome:'Cliente',cargo:'',cor:'#666',ap:{pele:'#e0ad86',cab:'longo',corCab:'#7a4a28',camisa:'#d9b05a',calca:'#4a5668'}},
 cl2:{nome:'Cliente',cargo:'',cor:'#666',ap:{pele:'#4f3021',cab:'raspado',corCab:'#15100e',camisa:'#8fb0a5',calca:'#4a4338',barriga:1.15}},
 cl3:{nome:'Cliente',cargo:'',cor:'#666',ap:{pele:'#a56b47',cab:'coque',corCab:'#8f8a84',camisa:'#c98a7a',saia:'#5a5a78',calca:'#5a5a78',alt:.93}},
@@ -119,5 +123,6 @@ window.GLOSSARIO={
 'Libras':'Língua Brasileira de Sinais.',
 'taxa de conversão':'De cada cem pessoas que chegaram, quantas fizeram o que se esperava.',
 'governança':'O modo como uma empresa é dirigida, controlada e presta contas.',
+'Fundo Garantidor de Créditos':'FGC. Fundo mantido pelos bancos que devolve parte do dinheiro do cliente se um banco quebrar.',
 'unidade':'No computador, o lugar de guardar arquivos, como o disco C: ou um pen drive.'
 };
