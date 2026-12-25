@@ -3,7 +3,7 @@
 Jogo de estudo em 3D para Escriturário (Agente Comercial), com base no edital de 2022. O edital novo ainda não saiu. Jogue em https://letslytherin.github.io/palacio-ipe/ ou baixe `palacio-ipe.html`, que funciona sem internet.
 
 - Atenda pessoas, escolha o que fazer em cada situação e responda às questões do concurso no meio do caso.
-- São 12 expedientes com 4 finais e 4 Casos do Palácio, um em cada sala: 184 questões criadas para treino.
+- São 12 expedientes com 4 finais e 8 Casos do Palácio, dois em cada sala: 216 questões criadas para treino.
 - Fontes em `fonte`. Para montar: `python -X utf8 monta.py` dentro dessa pasta e depois copiar `palacio-ipe.html` para `index.html`.
 - As questões deste repositório são criadas para treino, não são de prova real. O jogo aceita um arquivo particular de questões reais, que não fica aqui.
 - O banco, a cidade e as pessoas são inventados. O jogo não tem ligação com o Banco do Brasil.
