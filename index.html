@@ -171,6 +171,13 @@ duda:{nome:'Duda',cargo:'Neta de seu Otílio',cor:'#2f7a6a',ap:{pele:'#c98f68',c
 amparo:{nome:'Amparo',cargo:'Limpeza, turno da noite',cor:'#5a4a8a',ap:{pele:'#6f4630',cab:'trancas',corCab:'#2a2320',camisa:'#b8a8e0',calca:'#4a4a6a',cracha:'#2f5546',alt:.97}},
 neide:{nome:'Neide',cargo:'Doceira',cor:'#b0543a',ap:{pele:'#b97a56',cab:'coque',corCab:'#4a3a34',camisa:'#f4d8c0',saia:'#a04a3a',calca:'#a04a3a',brinco:'#e2b05a',barriga:1.08}},
 jamile:{nome:'Jamile',cargo:'Filha de Neide',cor:'#2f6a8a',ap:{pele:'#b97a56',cab:'longo',corCab:'#1c1412',camisa:'#dfe6ea',casaco:'#2f6a8a',calca:'#33404a',oculos:'#2b2320'}},
+valdete:{nome:'Valdete',cargo:'Cliente',cor:'#7a3a5a',ap:{pele:'#c98f68',cab:'cachos',corCab:'#a8a29a',camisa:'#e8c0c8',casaco:'#7a3a5a',calca:'#3a3f4a',oculos:'#5a2f45',brinco:'#e8e0d0',alt:.95}},
+jandira:{nome:'Jandira',cargo:'Noiva',cor:'#b0543a',ap:{pele:'#6f4630',cab:'black',corCab:'#17110f',camisa:'#f0c85a',saia:'#b0543a',calca:'#b0543a',brinco:'#e2b05a'}},
+bene:{nome:'Bené',cargo:'Noivo',cor:'#2f5a7a',ap:{pele:'#8a5638',cab:'curto',corCab:'#1c1412',barba:'#1c1412',camisa:'#a8c8e0',calca:'#33404a',alt:1.05}},
+socorro:{nome:'Socorro',cargo:'Capitã das Ipês',cor:'#8a6a10',ap:{pele:'#a56b47',cab:'coque',corCab:'#1c1412',camisa:'#f0c030',calca:'#1f3f8a',larg:1.06}},
+keila:{nome:'Keila',cargo:'Goleira das Ipês',cor:'#2f7a4a',ap:{pele:'#4f3021',cab:'trancas',corCab:'#15100e',camisa:'#5ab07a',calca:'#23303a',alt:1.07}},
+ze:{nome:'Zé',cargo:'José, o padeiro',cor:'#8a5a2f',ap:{pele:'#c98f68',cab:'calvo',corCab:'#6a5a4a',barba:'#6a5a4a',camisa:'#f4ead4',calca:'#5a4a3a',barriga:1.14}},
+josef:{nome:'Professor José',cargo:'José, o professor',cor:'#4a4a7a',ap:{pele:'#6f4630',cab:'curto',corCab:'#cfcac0',camisa:'#dfe6ea',casaco:'#6a5a42',calca:'#3a3a44',oculos:'#2b2320',alt:1.02}},
 cl1:{nome:'Cliente',cargo:'',cor:'#666',ap:{pele:'#e0ad86',cab:'longo',corCab:'#7a4a28',camisa:'#d9b05a',calca:'#4a5668'}},
 olga:{nome:'Olga',cargo:'Cliente',cor:'#5a4a7a',ap:{pele:'#c98f68',cab:'cachos',corCab:'#3a2118',camisa:'#c98ab0',calca:'#3f4a66',brinco:1,rodas:1}},
 cl2:{nome:'Cliente',cargo:'',cor:'#666',ap:{pele:'#4f3021',cab:'raspado',corCab:'#15100e',camisa:'#8fb0a5',calca:'#4a4338',barriga:1.15}},
@@ -180,6 +187,7 @@ cl5:{nome:'Passante',cargo:'',cor:'#666',ap:{pele:'#f0c9ab',cab:'cachos',corCab:
 };
 /* Palavra difícil: toque nela no jogo para ler a explicação */
 window.GLOSSARIO={
+'franquia':'No seguro, é a parte do prejuízo que fica com o segurado. A seguradora paga o que passar dela.',
 'Banco Central':'O órgão que cuida do dinheiro do país: controla a inflação, autoriza bancos a funcionar e os fiscaliza. Não abre conta para você.',
 'Sistema Financeiro Nacional':'O conjunto de todos que mexem com dinheiro dos outros no país: quem faz as regras, quem fiscaliza e quem atende.',
 'CMN':'Conselho Monetário Nacional. Faz as regras gerais do sistema financeiro. São três pessoas: o ministro da Fazenda, o do Planejamento e o presidente do Banco Central.',
@@ -2089,6 +2097,224 @@ e32q4:Q(A,'previsão','Pix','naira','A conta que se paga sozinha',
  ['A ideia é não precisar repetir a operação a cada mês.','A autorização prévia vale para os pagamentos que se repetem.','Senha não se entrega a ninguém.','O Pix funciona todos os dias, a qualquer hora.','A autorização pode ser cancelada pelo cliente.'],
  'Pix Automático: autoriza uma vez, paga nas datas certas.','Autorizar não é dar a senha. Quem manda na autorização é o cliente.',
  'Banco Central, regras do Pix Automático','https://www.bcb.gov.br/estabilidadefinanceira/pix','Quantas vezes é preciso autorizar?',{prev:1,obs:'O Pix Automático começou em junho de 2025, depois da prova de 2023.'})
+});})();
+</script>
+<script>/* Questões dos Casos do Palácio 13 a 16 (33 a 36). Todas criadas para treino. */
+(function(){const P='Língua Portuguesa',E='Língua Inglesa',M='Matemática',F='Matemática Financeira',B='Conhecimentos Bancários',I='Conhecimentos de Informática',V='Vendas e Negociação';
+const PL='https://www.planalto.gov.br/ccivil_03/',CDC=PL+'leis/l8078compilado.htm',LGPD=PL+'_ato2015-2018/2018/lei/l13709.htm',ANT={vig:'Lei em vigor antes de 2022'};
+const Q=(mat,top,ass,quem,tema,e,o,g,p,f,pg,art,link,dica,x)=>({mat,top,ass,quem,tema,selo:'treino',vig:'',e,o,g,p,f,pg,art,link,dica,...x});
+window.QUESTOES=Object.assign(window.QUESTOES||{},{
+/* ---------- Caso 13: O robô que pediu desculpas (Sala das Máquinas) ---------- */
+e33q1:Q(E,'1','Leitura de textos em inglês','naira','It only knows what comes next',
+ 'O manual do assistente virtual diz:\n\n“The assistant does not know what is true. It only knows which words usually come next. Never let it make a promise.”\n\nAccording to the text, the assistant',
+ ['always tells the truth.','chooses words that usually follow.','makes promises to customers safely.','knows every customer by name.','refuses to answer questions.'],1,
+ ['O texto diz o contrário: ele não sabe o que é verdade.','“Which words usually come next”: ele escolhe as palavras que costumam vir depois.','O manual avisa: nunca deixe o assistente prometer.','O texto não fala de nomes.','O texto não diz que ele se recusa a responder.'],
+ '“Usually” é geralmente. Costuma acertar, mas não garante.','“Promise” está no texto, mas depois de “never”. Leia a frase inteira.',
+ 'Leitura de texto em inglês','','O que vem depois de “it only knows”?',
+ {trad:['O assistente não sabe o que é verdade. Ele só sabe quais palavras costumam vir em seguida. Nunca o deixe fazer uma promessa.'],voc:[['which words','quais palavras'],['usually','geralmente'],['come next','vir em seguida'],['never let it','nunca o deixe'],['make a promise','fazer uma promessa']]}),
+e33q2:Q(P,'6','Pontuação','teodora','Uma vírgula que devolve dinheiro',
+ 'Valdete perguntou ao assistente: “Vocês recusam a devolução?” Ele respondeu:\n\n“Não, aceitamos o pedido da senhora.”\n\nSe a vírgula for retirada, a resposta passa a dizer que o banco',
+ ['aceita o pedido com atraso.','ainda não leu o pedido.','repete a mesma ideia.','não aceita o pedido.','pede desculpas à cliente.'],3,
+ ['Nada na frase fala de tempo.','A frase não fala de leitura.','A ideia muda. Com a vírgula, o “não” responde à pergunta, e “aceitamos” é um sim ao pedido.','Sem a vírgula, o “não” gruda no verbo: “Não aceitamos o pedido da senhora”.','Não há pedido de desculpas na frase.'],
+ 'Com vírgula, o “não” responde. Sem vírgula, o “não” nega o verbo.','É a mesma frase, com as mesmas palavras. A banca muda só um sinal e pergunta o sentido.',
+ 'Emprego da vírgula','','Leia em voz alta, sem parar depois do “não”.'),
+e33q3:Q(I,'2','Excel','naira','Procurar na primeira coluna',
+ 'Naíra tem uma tabela de tarifas nas células A2 a C5:\n\nT1 | Saque | 12\nT2 | Extrato | 18\nT3 | Cadastro | 26\nT4 | Envio | 31\n\nO que mostra a fórmula =PROCV("T3";A2:C5;3;FALSO)?',
+ ['26','Cadastro','18','T3','31'],0,
+ ['A função procura T3 na primeira coluna e devolve o que está na terceira coluna dessa linha: 26.','“Cadastro” está na segunda coluna. Sairia com o número 2 no lugar do 3.','18 é da linha de T2.','T3 é o que se procura, e não o que se devolve.','31 é da linha de T4.'],
+ 'PROCV: o que procuro, onde, em qual coluna, FALSO para exato.','O 3 da fórmula é o número da coluna. Não é a terceira linha nem o T3.',
+ 'Excel: função PROCV','','Ache a linha de T3. Depois, conte três colunas a partir da esquerda.'),
+e33q4:Q(I,'3','Segurança da informação','cema','O aplicativo que fingia ser outro',
+ 'Uma cliente baixou, por um link recebido, um aplicativo chamado “Ipezinho Oficial”. Ele parecia útil e até conversava. Escondido, copiava as senhas do celular.\n\nUm programa que se passa por útil para agir escondido é chamado de',
+ ['firewall.','backup.','cookie.','antivírus.','cavalo de troia.'],4,
+ ['O firewall controla o que entra e sai pela rede. É uma defesa.','Backup é cópia de segurança.','Cookie é um pequeno arquivo com que o site lembra de você.','O antivírus procura programas maliciosos.','O cavalo de troia, ou trojan, parece um presente e traz o ataque dentro.'],
+ 'Parece presente, traz o inimigo na barriga.','O verme se espalha sozinho pela rede. O cavalo de troia precisa que alguém o instale.',
+ 'Códigos maliciosos: cavalo de troia (trojan)','https://cartilha.cert.br/','Que presente os gregos deixaram na porta da cidade?'),
+e33q5:Q(I,'8','Correio eletrônico','cema','A resposta que só um recebeu',
+ 'Cema mandou um e-mail para oito colegas, todos no campo “Para”. Naíra quer que a resposta dela chegue a Cema e aos outros sete, sem digitar os endereços.\n\nQual opção ela deve usar?',
+ ['Responder','Arquivar','Responder a todos','Imprimir','Marcar como não lida'],2,
+ ['“Responder” manda só para quem enviou.','Arquivar tira a mensagem da caixa de entrada. Não envia nada.','“Responder a todos” inclui quem enviou e os outros destinatários visíveis.','Imprimir não envia mensagem.','Isso só muda a marca da mensagem na sua caixa.'],
+ 'Responder: um. Responder a todos: a turma inteira.','Quem estava em cópia oculta não aparece para ela e não recebe a resposta.',
+ 'Correio eletrônico: responder e responder a todos','','Quantas pessoas precisam receber?'),
+e33q6:Q(I,'3 e 5','Arquivos e pastas','cema','Apagou a seta ou a carta?',
+ 'No Windows, Anselmo tinha na área de trabalho um atalho para a pasta “Cartas”, que fica na unidade D:. Ele apagou o atalho.\n\nO que aconteceu com a pasta?',
+ ['Foi apagada junto com o atalho.','Continua em D:, com tudo dentro.','Foi para a área de trabalho.','Ficou vazia.','Mudou de nome.'],1,
+ ['O atalho é só um caminho. Apagar o caminho não apaga o lugar.','O atalho aponta para a pasta. A pasta não saiu de onde estava.','Nada foi movido.','O conteúdo está na pasta, e não no atalho.','Apagar um atalho não troca o nome de nada.'],
+ 'Atalho é placa na estrada. Tirar a placa não derruba a cidade.','O ícone do atalho parece o da pasta. A diferença é a setinha no canto.',
+ 'Windows: atalhos','','O que havia na área de trabalho: a pasta ou uma seta para ela?'),
+e33q7:Q(B,'19','Proteção de dados pessoais','cema','Quem negou foi a máquina',
+ 'Um programa negou o pedido de limite de uma cliente. Nenhuma pessoa participou da decisão, tomada só com os dados pessoais dela.\n\nPela LGPD, a cliente tem direito a',
+ ['receber o limite na hora.','conhecer os dados dos outros clientes.','uma indenização automática.','solicitar a revisão da decisão.','apagar a dívida que já tem.'],3,
+ ['A lei garante a revisão, e não o resultado.','Os dados dos outros são protegidos pela mesma lei.','A lei não prevê indenização só por haver decisão automatizada.','O art. 20 dá direito de solicitar a revisão de decisão tomada só por tratamento automatizado que afete os seus interesses, inclusive de crédito.','A LGPD cuida de dados. Ela não perdoa dívida.'],
+ 'Decidiu sozinha? Dá para pedir revisão.','Pedir revisão não é ganhar o pedido. Desconfie de opção que promete o resultado.',
+ 'Lei 13.709/2018 (LGPD), art. 20',LGPD,'A lei promete um resultado ou uma nova análise?',ANT),
+e33q8:Q(I,'1 e 5','Windows','cema','Trocar o nome sem abrir',
+ 'No Explorador de Arquivos do Windows, Anselmo selecionou o arquivo “carta_final_final2”. Quer mudar só o nome, sem abrir o arquivo.\n\nQual tecla ele pode usar?',
+ ['F2','F5','Esc','Tab','Home'],0,
+ ['F2 deixa o nome do item selecionado pronto para ser editado.','F5 atualiza a janela.','Esc cancela.','Tab passa de uma parte da janela para outra.','Home vai para o começo da lista.'],
+ 'F2: nome número dois.','F5 também é tecla de função e também funciona nessa janela, mas só atualiza.',
+ 'Windows: teclas de atalho do Explorador de Arquivos','','É uma tecla de função, na fileira de cima.'),
+
+/* ---------- Caso 14: A senha 62 (Salão do Atendimento) ---------- */
+e34q1:Q(V,'16','Atendimento','dalva','A língua que se vê',
+ 'Bené é surdo e se comunica em Libras, a Língua Brasileira de Sinais. Um colega diz que Libras é “só mímica”.\n\nPela Lei 10.436/2002, a Libras é',
+ ['uma tradução do português, feita com gestos.','um recurso válido só dentro das escolas.','um meio legal de comunicação e expressão.','um código secreto entre familiares.','uma língua que substitui o português escrito.'],2,
+ ['A Libras tem gramática própria. Não é português com gestos.','A lei não limita a Libras à escola.','A lei reconhece a Libras como meio legal de comunicação e expressão.','É a língua de uma comunidade inteira, e não de uma família.','A própria lei diz que a Libras não pode substituir a modalidade escrita da língua portuguesa.'],
+ 'Libras é língua: tem gramática, e a lei reconhece.','A última opção exagera. Reconhecer uma língua não é trocar a outra.',
+ 'Lei 10.436/2002, arts. 1º e 4º',PL+'leis/2002/l10436.htm','Reconhecida pela lei, mas sem apagar a outra.',ANT),
+e34q2:Q(V,'17','Código do Consumidor','cema','O preço que valia ontem',
+ 'Jandira recebeu, no dia 1º, o orçamento do bufê: R$ 3.000,00. O papel não fala em prazo de validade. No dia 8, ela aceitou, e o bufê quis cobrar R$ 3.600,00.\n\nPelo Código de Defesa do Consumidor, o bufê',
+ ['pode cobrar mais, porque passou uma semana.','pode cobrar mais, se avisar na hora.','pode cobrar a metade da diferença.','só fica preso ao preço se houver testemunha.','deve manter o preço, porque o orçamento vale por dez dias.'],4,
+ ['Uma semana ainda está dentro dos dez dias.','Avisar não basta. O valor orçado ainda vale.','A lei não divide a diferença.','A lei não pede testemunha.','Se nada diferente foi combinado, o valor orçado vale por dez dias, contados do recebimento.'],
+ 'Orçamento sem prazo escrito: dez dias.','São dez dias do recebimento, e não da data em que o papel foi feito.',
+ 'Código de Defesa do Consumidor, Lei 8.078/1990, art. 40, § 1º',CDC,'Conte os dias desde que ela recebeu o papel.',ANT),
+e34q3:Q(V,'17','Código do Consumidor','dalva','O álbum que sumiu do anúncio',
+ 'O anúncio do fotógrafo dizia: “álbum impresso incluído”. Jandira pagou. Agora ele se recusa a entregar o álbum.\n\nPelo Código de Defesa do Consumidor, ela pode escolher entre exigir o álbum, aceitar outro equivalente ou',
+ ['multar o fotógrafo por conta própria.','desfazer o contrato, com o dinheiro de volta e perdas e danos.','esperar a próxima promoção.','pagar de novo, com desconto.','ficar com a câmera como garantia.'],1,
+ ['Quem aplica multa é o órgão público, e não o consumidor.','É a terceira saída do art. 35: rescindir, receber de volta o que pagou, atualizado, mais perdas e danos.','A lei não manda esperar.','Ela já pagou pelo álbum.','A lei não autoriza tomar um bem dele.'],
+ 'Oferta recusada: cumpre, troca por igual ou desfaz.','Quem escolhe é o consumidor. Se a opção disser “à escolha do fornecedor”, está errada.',
+ 'Código de Defesa do Consumidor, Lei 8.078/1990, art. 35',CDC,'As duas primeiras saídas mantêm o negócio. Qual é a que termina?',ANT),
+e34q4:Q(V,'7','Qualidade em serviços','dalva','Esperava pouco, recebeu muito',
+ 'Um casal pediu cinco minutos na agência e esperava ouvir um “não”. Foi recebido com cadeiras arrumadas e saiu encantado.\n\nEm qualidade de serviços, a satisfação do cliente nasce da comparação entre',
+ ['o que ele esperava e o que percebeu.','o preço e o custo do serviço.','o número de clientes e o de funcionários.','o lucro do ano e o do ano anterior.','a propaganda do banco e a do concorrente.'],0,
+ ['Se a percepção alcança ou passa a expectativa, há satisfação. Se fica abaixo, há frustração.','Preço menos custo é margem. Interessa à empresa.','Isso mede o tamanho da equipe.','Isso mede resultado financeiro.','O cliente avalia o que viveu, e não duas propagandas.'],
+ 'Satisfação: recebido contra esperado.','Prometer demais aumenta a expectativa. O mesmo serviço, então, passa a decepcionar.',
+ 'Qualidade em serviços: expectativa e percepção','','O casal ficou encantado em relação a quê?'),
+e34q5:Q(V,'8','Técnicas de vendas','rubens','Antes da primeira conversa',
+ 'Rubens faz uma lista de lojas da cidade que ainda não são clientes, para descobrir quais podem precisar de uma maquininha. Ainda não falou com nenhuma.\n\nEssa etapa da venda se chama',
+ ['fechamento.','pós-venda.','negociação de preço.','prospecção.','tratamento de objeções.'],3,
+ ['Fechamento é quando o cliente decide comprar.','Pós-venda é o cuidado depois da compra.','Ainda não há conversa nem proposta.','Prospecção é procurar e identificar possíveis clientes.','Objeção é a dúvida que o cliente apresenta. Ninguém disse nada ainda.'],
+ 'Prospectar é procurar: vem antes de tudo.','A frase “ainda não falou com nenhuma” elimina as etapas de conversa.',
+ 'Etapas da venda: prospecção','','Ele está vendendo ou procurando para quem vender?'),
+e34q6:Q(P,'3 e 5','Pronomes','teodora','De quem era a senha?',
+ 'Teodora achou um problema no convite:\n\n“Bené disse a Jandira que a sua senha era a 62.”\n\nNão dá para saber de quem era a senha. Qual frase deixa claro que era a de Bené?',
+ ['Bené disse a Jandira que sua senha era a 62.','Bené disse a Jandira que a senha era a 62.','Bené disse a Jandira que a senha dele era a 62.','Bené disse a Jandira que a senha dela era a 62.','Disse Bené a Jandira que a sua senha era a 62.'],2,
+ ['Tirar o “a” não resolve. “Sua” ainda pode ser dele ou dela.','Agora não se fala de dono nenhum.','“Dele” só pode ser Bené.','“Dela” aponta para Jandira.','Só a ordem mudou. A dúvida ficou.'],
+ 'Dois donos possíveis? Troque “sua” por “dele” ou “dela”.','Três opções parecem consertar a frase, mas só mexem na ordem ou no artigo.',
+ 'Pronome possessivo e ambiguidade','','Qual palavra só serve para um homem?'),
+e34q7:Q(E,'1','Leitura de textos em inglês','naira','The machine made a mistake',
+ 'Do discurso de Jandira, que Naíra traduziu para uma convidada:\n\n“We both had number 62. The machine made a mistake that day. I have never complained about it.”\n\nIt can be inferred that Jandira',
+ ['lost her number that day.','complained to the bank manager.','fixed the machine herself.','never went back to the bank.','is happy about the mistake.'],4,
+ ['Os dois tinham número: “we both had number 62”.','Ela diz o contrário: nunca reclamou.','O texto não fala em conserto.','O texto não diz isso.','Ela nunca reclamou do erro, porque foi ele que juntou os dois.'],
+ '“Never complained”, dito em um casamento, é um obrigado.','“Complained” aparece no texto, mas junto de “never”.',
+ 'Leitura de texto em inglês: inferência','','Ela está contando isso no próprio casamento. O erro foi ruim para ela?',
+ {trad:['Nós dois tínhamos o número 62. A máquina cometeu um erro naquele dia. Eu nunca reclamei disso.'],voc:[['both','os dois'],['made a mistake','cometeu um erro'],['that day','naquele dia'],['complain about','reclamar de']]}),
+e34q8:Q(M,'1','Problemas de contagem','anselmo','Os noivos ficam juntos',
+ 'Para a foto, cinco pessoas vão ocupar cinco cadeiras em fila: Jandira, Bené e três padrinhos. Os noivos precisam ficar lado a lado.\n\nDe quantas maneiras diferentes as cinco pessoas podem se sentar?',
+ ['24','48','120','60','12'],1,
+ ['24 conta o casal como um bloco, mas esquece que os dois podem trocar de lugar.','O casal vira um bloco: quatro peças, 24 ordens. E o casal pode trocar de lado: 24 × 2 = 48.','120 é o total sem nenhuma exigência.','60 é a metade de 120. A exigência não corta pela metade.','12 multiplica 6 por 2: ordenou só os padrinhos e esqueceu o lugar do bloco.'],
+ 'Gente que fica junta vira uma peça só. Depois, vire a peça.','24 está nas opções para quem para no meio. Falta multiplicar por 2.',
+ 'Permutação com elementos juntos','','Amarre os noivos. Quantas peças sobram para arrumar?',
+ {conta:['Noivos juntos: 1 bloco + 3 padrinhos = 4 peças.','Ordens das peças: 4 × 3 × 2 × 1 = 24.','Dentro do bloco: 2 ordens.','24 × 2 = 48.'],est:'Sem exigência, seriam 120. Com exigência, tem de dar menos.'}),
+
+/* ---------- Caso 15: O ônibus das Ipês (Sala dos Juros) ---------- */
+e35q1:Q(F,'1 e 3','Juros compostos','rubens','Duas parcelas trazidas para hoje',
+ 'Uma loja aceita vender um ônibus usado em dois pagamentos: R$ 6.600,00 daqui a um ano e R$ 7.260,00 daqui a dois anos. A taxa é de 10% ao ano, em [[juros compostos]].\n\nQual seria o preço à vista equivalente?',
+ ['R$ 13.860,00','R$ 12.600,00','R$ 11.454,55','R$ 12.000,00','R$ 11.088,00'],3,
+ ['Aqui só se somaram as parcelas, como se um ano não custasse nada.','Aqui os dois valores voltaram um ano só. A segunda parcela tem de voltar dois.','Aqui a soma inteira voltou dois anos. A primeira só volta um.','6.600 ÷ 1,1 = 6.000 e 7.260 ÷ 1,21 = 6.000. Somando, 12.000.','Tirar 20% da soma não é trazer para hoje.'],
+ 'Cada parcela volta pelo seu próprio tempo. Só depois se soma.','Todas as opções erradas somam antes de trazer para a mesma data.',
+ 'Valor presente em juros compostos: VP = VF ÷ (1 + i)ⁿ','','Quanto vale hoje a primeira? E a segunda, sozinha?',
+ {conta:['Primeira: 6.600 ÷ 1,1 = 6.000.','Segunda: 7.260 ÷ (1,1 × 1,1) = 7.260 ÷ 1,21 = 6.000.','6.000 + 6.000 = 12.000.'],est:'A soma é 13.860. Hoje tem de valer menos que isso.'}),
+e35q2:Q(F,'4','Price e SAC','rubens','A última parcela no SAC',
+ 'Um empréstimo de R$ 12.000,00 será pago em 12 parcelas mensais pelo [[Sistema de Amortização Constante]], com taxa de 1% ao mês.\n\nQual é o valor da última parcela?',
+ ['R$ 1.120,00','R$ 1.010,00','R$ 1.000,00','R$ 1.060,00','R$ 1.110,00'],1,
+ ['Essa é a primeira parcela: 1.000 mais 1% de 12.000.','Na última, a dívida é só de 1.000. O juro é 10. A parcela é 1.010.','1.000 é só a amortização. Falta o juro do último mês.','1.060 usa a dívida do meio do caminho.','Essa é a segunda parcela: 1.000 mais 1% de 11.000.'],
+ 'Última do SAC: uma amortização mais o juro sobre ela.','A última parcela ainda tem juro. É pouco, mas tem.',
+ 'SAC: parcela = amortização + saldo devedor × taxa','','Antes da última, quanto ainda se deve?',
+ {conta:['Amortização: 12.000 ÷ 12 = 1.000.','Antes da última, a dívida é de 1.000.','Juro: 1% de 1.000 = 10.','Parcela: 1.000 + 10 = 1.010.'],est:'As parcelas do SAC só descem. A última fica logo acima da amortização.'}),
+e35q3:Q(F,'4','Price e SAC','socorro','Quanto custa o empréstimo inteiro',
+ 'O mesmo empréstimo de R$ 12.000,00, pela [[tabela Price]], teria 12 parcelas iguais de R$ 1.066,19.\n\nQual é o total de juros pago nas 12 parcelas?',
+ ['R$ 120,00','R$ 66,19','R$ 1.440,00','R$ 12.794,28','R$ 794,28'],4,
+ ['120 é só o juro do primeiro mês.','66,19 é o que cada parcela passa de 1.000. Falta multiplicar por 12.','1.440 seria 1% de 12.000 todo mês, como se a dívida nunca baixasse.','Esse é o total pago, com o empréstimo dentro.','12 × 1.066,19 = 12.794,28. Tirando os 12.000 emprestados, sobram 794,28.'],
+ 'Total de juros = tudo o que paguei menos o que peguei.','O total pago também está nas opções. A pergunta quer só os juros.',
+ 'Tabela Price: total de juros = soma das parcelas − principal','','Some as parcelas. Depois, tire o que ela pegou.',
+ {conta:['12 × 1.066,19 = 12.794,28.','12.794,28 − 12.000,00 = 794,28.'],est:'Cada parcela passa cerca de 66 de 1.000. E 12 × 66 é perto de 790.'}),
+e35q4:Q(F,'2','Juros simples','anselmo','Em quantos meses rende um quinto?',
+ 'O time guardou um dinheiro que rende 2,5% ao mês, em juros simples.\n\nEm quantos meses os juros somam 20% do valor guardado?',
+ ['5','10','8','20','12'],2,
+ ['Em 5 meses, os juros somam 12,5%.','Em 10 meses, os juros somam 25%.','8 × 2,5% = 20%.','Em 20 meses, os juros somam 50%.','Em 12 meses, os juros somam 30%.'],
+ 'Juros simples: todo mês é igual. Basta dividir.','Não falta o valor guardado. Em porcentagem, ele não faz diferença.',
+ 'Juros simples: J = C × i × n','','Quantas vezes 2,5 cabe em 20?',
+ {conta:['Juros em n meses: 2,5% × n.','2,5 × n = 20.','n = 20 ÷ 2,5 = 8.'],est:'A 2% ao mês, seriam 10 meses. Com taxa maior, leva menos.'}),
+e35q5:Q(V,'17','Código do Consumidor','cema','O defeito que estava escondido',
+ 'As jogadoras compraram o ônibus em uma loja. No quarto mês, apareceu um defeito de fábrica no motor, que ninguém tinha como ver antes.\n\nPelo Código de Defesa do Consumidor, o prazo de 90 dias para reclamar começa',
+ ['quando o defeito fica evidente.','no dia da compra.','no dia da primeira viagem.','quando a última parcela é paga.','no dia em que a loja abre.'],0,
+ ['No vício oculto, o prazo só começa quando o defeito fica evidenciado.','Isso vale para o defeito fácil de ver: conta da entrega. O do motor estava escondido.','A lei não conta da primeira viagem.','O pagamento não marca o começo desse prazo.','A abertura da loja não tem relação com o defeito.'],
+ 'Defeito escondido: o relógio só anda quando ele aparece.','São 90 dias para produto durável e 30 para não durável. O que muda, no vício oculto, é o começo da conta.',
+ 'Código de Defesa do Consumidor, Lei 8.078/1990, art. 26, II e § 3º',CDC,'Dá para reclamar do que ainda não se vê?',ANT),
+e35q6:Q(M,'3','Proporção e regra de três','anselmo','Quem viaja mais paga mais',
+ 'Três times vão dividir uma despesa de R$ 6.000,00 do ônibus, em partes proporcionais ao número de viagens de cada um: 2, 3 e 5.\n\nQuanto paga o time que faz 3 viagens?',
+ ['R$ 2.000,00','R$ 1.200,00','R$ 1.800,00','R$ 3.000,00','R$ 600,00'],2,
+ ['2.000 é a divisão em três partes iguais.','1.200 é do time de 2 viagens.','São 10 partes de 600. Três partes dão 1.800.','3.000 é do time de 5 viagens.','600 é o valor de uma viagem só.'],
+ 'Some as partes, ache o valor de uma e multiplique.','São três times, mas dez partes. Não divida por três.',
+ 'Divisão em partes proporcionais','','Quantas viagens há no total?',
+ {conta:['2 + 3 + 5 = 10 partes.','6.000 ÷ 10 = 600 por viagem.','3 × 600 = 1.800.'],est:'Três viagens em dez são quase um terço. O valor fica um pouco abaixo de 2.000.'}),
+e35q7:Q(P,'7','Concordância','teodora','Mais de uma, verbo no singular',
+ 'Teodora revisa o cartaz da rifa do ônibus. Qual frase está de acordo com a norma-padrão?',
+ ['Faltou três parcelas.','Mais de uma jogadora pagou em moedas.','Vendeu-se duzentas rifas.','Chegou as camisas novas.','As jogadoras do time agradece.'],1,
+ ['Quem faltou foram três parcelas: faltaram.','Com “mais de uma”, o verbo concorda com o número da expressão: uma jogadora pagou.','Rifas são vendidas: venderam-se duzentas rifas.','Quem chegou foram as camisas: chegaram.','As jogadoras agradecem. “Do time” não manda no verbo.'],
+ '“Mais de uma” é plural na ideia e singular no verbo.','A frase certa soa errada, porque a ideia é de várias. A banca conta com isso.',
+ 'Concordância verbal: expressão “mais de um”','','Em cada frase, ache o sujeito. Três deles estão depois do verbo.'),
+e35q8:Q(E,'1','Leitura de textos em inglês','naira','No more excuses',
+ 'Keila escreveu na página do time:\n\n“We used to walk to away games and arrive tired. Now we have a bus. We arrive on time, and we have no more excuses.”\n\nAccording to the text, the players',
+ ['still walk to every game.','sold their old bus.','arrive late because of the bus.','no longer walk to away games.','stopped playing away games.'],3,
+ ['“Used to walk” é passado que acabou. “Still” diz que continua.','O texto fala de ter um ônibus, e não de vender.','Elas chegam na hora: “on time”.','“Used to” mostra um costume que ficou para trás. “No longer” diz o mesmo: não mais.','Elas continuam a jogar fora. Só mudou o transporte.'],
+ '“Used to” + verbo: antes era assim, agora não é.','“Away games” são jogos fora de casa. “Away” não quer dizer que elas pararam.',
+ 'Leitura de texto em inglês: used to','','Elas ainda andam a pé até o jogo?',
+ {trad:['Nós costumávamos ir a pé aos jogos fora de casa e chegávamos cansadas. Agora temos um ônibus. Chegamos na hora e não temos mais desculpas.'],voc:[['used to walk','costumava ir a pé'],['away games','jogos fora de casa'],['on time','na hora'],['no longer','não mais'],['excuse','desculpa']]}),
+
+/* ---------- Caso 16: Os dois Josés (O Cofre) ---------- */
+e36q1:Q(B,'19','Proteção de dados pessoais','cema','O endereço do outro',
+ 'O banco guarda, no cadastro de um cliente, o endereço de outra pessoa com o mesmo nome. Ele percebe e pede o conserto.\n\nPela LGPD, esse pedido corresponde ao direito de',
+ ['correção de dados inexatos.','venda dos próprios dados.','sigilo de voto.','aumento de limite.','acesso aos dados do outro cliente.'],0,
+ ['O titular pode pedir a correção de dados incompletos, inexatos ou desatualizados.','A lista de direitos do art. 18 não fala em venda.','Isso é de eleição.','A LGPD não trata de limite de crédito.','Cada titular tem direito aos próprios dados, e não aos de outra pessoa.'],
+ 'Dado errado sobre mim: posso mandar consertar.','Acesso é um direito da lista, mas só aos dados da própria pessoa.',
+ 'Lei 13.709/2018 (LGPD), art. 18, III',LGPD,'O que ele quer: ver, vender ou consertar?',ANT),
+e36q2:Q(V,'17','Código do Consumidor','cema','Ninguém me avisou',
+ 'Zé descobriu, ao tentar comprar um forno, que o nome dele estava em um cadastro de devedores. Ele não tinha pedido esse registro nem recebeu aviso.\n\nPelo Código de Defesa do Consumidor, a abertura desse registro deveria ter sido comunicada a ele',
+ ['pelo vizinho mais próximo.','só depois de cinco anos.','por escrito.','apenas se ele perguntasse.','somente se a dívida fosse alta.'],2,
+ ['A lei não passa essa tarefa a vizinhos.','Cinco anos é o limite de tempo da informação negativa, e não o prazo do aviso.','A abertura de cadastro não solicitada pelo consumidor deve ser comunicada a ele por escrito.','O aviso não depende de pergunta.','A lei não faz diferença pelo valor.'],
+ 'Abriram registro sem eu pedir? Têm de me avisar por escrito.','Os “cinco anos” são do mesmo artigo, mas de outra regra.',
+ 'Código de Defesa do Consumidor, Lei 8.078/1990, art. 43, § 2º',CDC,'De que forma se prova que alguém foi avisado?',ANT),
+e36q3:Q(B,'5','Produtos bancários','rubens','A parte que fica com você',
+ 'A perua da padaria está no seguro. O contrato prevê [[franquia]] de R$ 1.500,00. Uma batida causou um estrago parcial, de R$ 5.000,00, coberto pelo contrato.\n\nQuanto a seguradora paga?',
+ ['R$ 5.000,00','R$ 1.500,00','R$ 6.500,00','Nada','R$ 3.500,00'],4,
+ ['Assim, a franquia não existiria.','1.500 é a parte do segurado.','Aqui a franquia foi somada. Ela se desconta.','O estrago passou da franquia. Então a seguradora paga o que passou.','5.000 − 1.500 = 3.500. A franquia é a parte do segurado.'],
+ 'Franquia: a primeira fatia do prejuízo é sua.','Prêmio é o que se paga para ter o seguro. Franquia só aparece quando há prejuízo.',
+ 'Seguros: franquia','','Que parte do conserto fica com o dono da perua?',
+ {conta:['Prejuízo: 5.000.','Parte do segurado: 1.500.','Seguradora: 5.000 − 1.500 = 3.500.'],est:'A seguradora paga menos que o prejuízo inteiro.'}),
+e36q4:Q(B,'1','Sistema Financeiro Nacional','anselmo','O banco em que o cliente é dono',
+ 'O professor tem conta em uma cooperativa de crédito e diz: “lá eu não sou só cliente”.\n\nEle tem razão, porque, na cooperativa de crédito, quem usa os serviços como associado também é',
+ ['funcionário.','fiscal do Banco Central.','credor do governo.','dono, com direito a um voto.','avalista de todos os outros.'],3,
+ ['Associado não é empregado.','Quem fiscaliza é o Banco Central. O associado não tem esse cargo.','Isso descreve quem compra título público.','O associado é dono e usuário ao mesmo tempo. Na assembleia, a regra é um voto por pessoa, e não por capital.','Ser associado não é dar aval às dívidas dos outros.'],
+ 'Cooperativa: uma pessoa, um voto. Na companhia aberta, em regra, uma ação ordinária, um voto.','A cooperativa de crédito também é autorizada e fiscalizada pelo Banco Central. Ter dono diferente não a tira do sistema.',
+ 'Lei 5.764/1971, art. 4º, V, e Lei Complementar 130/2009',PL+'leis/l5764.htm','Quem manda em uma cooperativa?',ANT),
+e36q5:Q(B,'5','Produtos bancários','rubens','Um dia antes do aniversário',
+ 'Zé depositou R$ 1.000,00 na poupança no dia 10. No dia 9 do mês seguinte, sacou tudo.\n\nQuanto esse depósito rendeu?',
+ ['O rendimento do mês inteiro.','Nada, porque não completou o mês.','Metade do rendimento do mês.','O rendimento de 29 dias.','O dobro, por ter ficado parado.'],1,
+ ['O mês não se completou. Faltou um dia.','O rendimento é creditado no aniversário do depósito. Quem saca antes perde o rendimento daquele mês sobre o valor sacado.','A poupança não paga meio mês.','A poupança comum não conta dia a dia.','Não existe essa regra.'],
+ 'Poupança faz aniversário. Quem sai na véspera fica sem bolo.','Outros investimentos podem render por dia. A poupança só paga no aniversário.',
+ 'Lei 8.177/1991, art. 12',PL+'leis/l8177.htm','Em que dia o depósito faz um mês?',ANT),
+e36q6:Q(P,'1','Compreensão de textos','teodora','A carta emprestada',
+ 'Trecho da carta que o professor escreveu:\n\n“Não sou o seu pai. Tenho só o nome dele e as suas cartas, que chegam aqui por engano. Mas quem escreve tanto a um pai ainda não foi embora.”\n\nNa última frase, o professor quer dizer que a moça',
+ ['ainda tem afeto pelo pai.','mora na mesma casa que o pai.','escreve cartas curtas.','confundiu os dois homens de propósito.','não sabe o próprio endereço.'],0,
+ ['“Ainda não foi embora” é figurado: quem escreve tanto continua ligada ao pai.','É o contrário. Ela escreve porque está longe.','O texto diz que ela escreve tanto.','As cartas chegam “por engano”.','O engano é na entrega. O texto não fala do endereço dela.'],
+ 'Se ao pé da letra não cabe, o sentido é figurado.','Quem lê “não foi embora” ao pé da letra marca a opção da mesma casa.',
+ 'Compreensão de texto: sentido figurado','','Ela está longe. Então, o que é que não foi embora?'),
+e36q7:Q(E,'1','Leitura de textos em inglês','naira','Only one of them wrote back',
+ 'A filha de Zé escreveu, em um trabalho da faculdade:\n\n“My father has the most common name in the country. My letters reached the wrong man for months. The wrong man was the only one who wrote back.”\n\nAccording to the text, who answered the letters?',
+ ['Her father.','Nobody.','The bank.','A teacher from her college.','The man who got them by mistake.'],4,
+ ['O pai não recebeu as cartas. Elas foram para outro homem.','Alguém respondeu: “wrote back”.','O texto não fala do banco.','O texto não diz a profissão dele.','“The wrong man” recebeu por engano e foi o único que respondeu.'],
+ '“Write back” é responder por escrito.','Você sabe, pela história, que ele é professor. A questão pergunta pelo texto.',
+ 'Leitura de texto em inglês','','Quem é “the wrong man”?',
+ {trad:['Meu pai tem o nome mais comum do país. Minhas cartas chegaram ao homem errado durante meses. O homem errado foi o único que respondeu.'],voc:[['common','comum'],['reach','chegar a'],['the wrong man','o homem errado'],['for months','durante meses'],['write back','responder por carta']]}),
+e36q8:Q(F,'3','Juros compostos','anselmo','Tirou um pouco no meio do caminho',
+ 'Zé aplicou R$ 10.000,00 a 10% ao ano, em [[juros compostos]]. No fim do primeiro ano, logo depois dos juros, retirou R$ 1.000,00. O resto ficou por mais um ano.\n\nQuanto ele tem no fim do segundo ano?',
+ ['R$ 12.100,00','R$ 11.100,00','R$ 10.000,00','R$ 11.000,00','R$ 9.900,00'],3,
+ ['Esse seria o valor sem a retirada.','Aqui a retirada saiu só no fim. O que saiu no meio também deixou de render.','Esse é o valor logo depois da retirada.','10.000 vira 11.000. Sai 1.000 e ficam 10.000, que viram 11.000 de novo.','Aqui a retirada saiu antes do primeiro ano e só um ano rendeu.'],
+ 'Mexeu no dinheiro? Pare, refaça o saldo e só depois continue.','11.100 está nas opções para quem desconta os 1.000 só no final.',
+ 'Juros compostos com retirada intermediária','','Quanto sobrou no dia em que ele tirou o dinheiro?',
+ {conta:['Fim do 1º ano: 10.000 × 1,1 = 11.000.','Depois da retirada: 11.000 − 1.000 = 10.000.','Fim do 2º ano: 10.000 × 1,1 = 11.000.'],est:'Sem mexer, seriam 12.100. Ele tirou 1.000 e perdeu o juro desses 1.000.'})
 });})();
 </script>
 <script>/* Reforço: questões extras só sobre o que mais caiu em 2023. Ids começam com x. Entram no Treino e na Prova, não na história. */
@@ -5246,6 +5472,342 @@ b32:{de:'naira',ctx:'A empresa da fita dourada disputa o contrato dos cartazes. 
 };
 })();
 </script>
+<script>/* Casos do Palácio 13 a 16 (33 a 36): um em cada sala. */
+(function(){
+const w=x=>x+1000,PL='https://www.planalto.gov.br/ccivil_03/',CDC=PL+'leis/l8078compilado.htm',LGPD=PL+'_ato2015-2018/2018/lei/l13709.htm';
+const equipe=j=>{j.poe('dalva',3.4,.95,0,{senta:1});j.poe('cema',18.6,.95,0,{senta:1});j.poe('anselmo',17,6.3,0,{senta:1});j.poe('rubens',6,6.35,0);j.poe('naira',9.4,6.35,0,{senta:1});},
+ fila=(j,...l)=>l.forEach((c,i)=>j.poe(c,14.6+i*1.9,11.65,180,{senta:1})),
+ cena=async(j,h,hora,a,b)=>{await j.lugar('agencia',h,hora,{seco:true});equipe(j);j.painel(a,b);},
+ em=(j,eu,pos,l)=>{j.poe('eu',w(eu[0]),eu[1],eu[2]);pos.forEach((p,i)=>l[i]&&j.poe(l[i],w(p[0]),p[1],p[2]));},
+ maq=(j,...l)=>em(j,[-8.6,-3.9,-90],[[-10,-3.7,80],[-9.3,-5,0]],l),
+ imp=(j,...l)=>em(j,[-8.4,-10,-90],[[-9.7,-10.1,90],[-9.1,-8.9,150]],l),
+ jur=(j,...l)=>em(j,[-9,-14.9,-90],[[-10.4,-14.7,90],[-9.6,-13.4,170]],l),
+ sal=(j,...l)=>em(j,[8.6,-5.2,90],[[10,-5.1,-90],[9.4,-3.9,180]],l),
+ cof=(j,...l)=>em(j,[8.2,-14.6,90],[[9.6,-14.4,-90],[9.2,-15.9,-30]],l),
+ fundo=(j,...l)=>em(j,[8.4,-20.6,90],[[9.8,-20.4,-90],[9.6,-21.8,-50]],l),
+ praca=async(j,h,hora,...l)=>{await j.lugar('agencia',h,hora,{seco:true});j.painel('---',h==='manha'?'abre às 10h':'até amanhã');j.poe('eu',10.8,18.4,0);[[8.4,22.12,0,{senta:1}],[12.8,20.4,-40],[14,22.12,0,{senta:1}]].forEach((p,i)=>l[i]&&j.poe(l[i],...p));};
+const qs=(n,...o)=>o.map(i=>`e${n}q${i}`);
+
+/* ================= Caso 13: Sala das Máquinas ================= */
+EXPEDIENTES[33]={n:33,caso:13,nome:'O robô que pediu desculpas',questoes:qs(33,2,1,4,3,6,8,7,5),
+resumo:'Sala das Máquinas. O assistente virtual da agência prometeu devolver o dinheiro de uma cliente. Ninguém o autorizou, e ele escreve como alguém da casa. Cai: segurança da informação, Excel, atalhos e nomes de arquivos no Windows, correio eletrônico, LGPD, vírgula e inglês.',
+redacao:{tema:'Quando a máquina responde por nós: limites da inteligência artificial no atendimento',apoio:['Programas que conversam atendem mais gente, a qualquer hora.','Eles podem afirmar com segurança uma coisa que não é verdade.','Discuta quem deve responder pelo que a máquina diz.']},
+mudou:m=>[{honra:'Dalva autorizou a devolução dos R$ 312,00, como exceção. A promessa da máquina foi cumprida por gente.',analisa:'As tarifas de Valdete foram revistas uma por uma. Voltaram R$ 78,00, com explicação linha por linha.',ouve:'Valdete escolheu fazer uma reclamação formal. Levou o protocolo dobrado dentro da carta antiga.'}[m.promessa],{avisa:'O assistente agora começa assim: “Sou um programa. Se for importante, chame uma pessoa.”',cala:'O assistente foi desligado. No lugar da tela, há uma cadeira e alguém sentado nela.',carta:'Anselmo atende uma hora por dia na tela, com o nome dele embaixo. A fila é maior que a do robô.'}[m.robo]].filter(Boolean),
+fontes:[{caso:'A revisão da decisão automática',rot:'oficial',txt:'Lei 13.709/2018 (LGPD), art. 20.',link:LGPD},{caso:'Os programas que fingem ser úteis',rot:'oficial',txt:'Cartilha de Segurança para Internet, do CERT.br.',link:'https://cartilha.cert.br/'},{caso:'Valdete e o Ipezinho',rot:'comum',txt:'Situação inventada. O assistente não copia nenhum produto real.'}],
+cenas:[
+async j=>{
+ await cena(j,'manha','10:15','004','Mesa 1');fila(j,'cl3');maq(j,'valdete','teodora');
+ await j.titulo('Caso 13','O robô que pediu desculpas','Sala das Máquinas. Uma terça de agosto');
+ await j.narra('Uma mulher abre a bolsa e tira doze folhas grampeadas. É uma conversa inteira, impressa em letra grande.');
+ await j.fala('valdete','Valdete. O rapaz do computador me deu razão. Quero os meus trezentos e doze reais.');
+ await j.narra('O rapaz do computador é o Ipezinho, o assistente virtual. Está em teste há uma semana. Tem um chapéu de flor e nenhuma autorização para devolver dinheiro.');
+ await j.fala('teodora','Antes de discutir o dinheiro, vamos discutir esta vírgula. Ela muda tudo.');
+ await j.q('e33q2',{ok:async()=>{await j.fala('valdete','Eu li com a vírgula. Li umas seis vezes, na verdade.');},x:async()=>{await j.fala('teodora','A vírgula está aí, na folha. Com ela, o “não” responde à pergunta. E o resto é um sim.');}},{marca:'virgula'});
+ j.pista('A promessa','O assistente escreveu que o banco aceitava devolver R$ 312,00 a Valdete. Ninguém autorizou.');
+},
+async j=>{
+ await cena(j,'manha','10:50','006','Mesa 1');maq(j,'cema','naira');
+ await j.titulo('10:50','O manual','Trinta páginas que ninguém tinha aberto');
+ await j.fala('naira','Está em inglês. Na página dois, eles avisam. Na página dois!');
+ await j.q('e33q1',{ok:async()=>{await j.fala('cema','Ele não mentiu, então. Ele nem sabe o que é mentira. É pior.');},x:async()=>{await j.fala('naira','Ele não sabe o que é verdade. Só sabe qual palavra costuma vir depois.');}},{marca:'manual'});
+ await j.fala('cema','E já existe imitação dele. Uma cliente baixou um “Ipezinho Oficial” por um link. O celular dela contou tudo a um desconhecido.');
+ await j.q('e33q4',{ok:async()=>{await j.fala('cema','Isso. Com flor no chapéu e tudo. O nosso só fala demais. Aquele rouba.');},x:async()=>{await j.fala('cema','Parece presente e traz o ataque dentro. O nome vem de uma história bem antiga.');}});
+},
+async j=>{
+ await cena(j,'manha','11:30','009','Mesa 1');maq(j,'valdete','naira');
+ await j.titulo('11:30','Trezentos e doze','O que foi cobrado, linha por linha');
+ await j.fala('naira','Fiz uma tabela das tarifas. A senhora diz o código, e a planilha acha o valor.');
+ await j.q('e33q3',{ok:async()=>{await j.narra('Valdete diz os códigos de cor. Algumas cobranças estão certas. Outras, Naíra marca de amarelo e não comenta.');},x:async()=>{await j.fala('naira','Primeiro ela acha a linha. Depois anda até a terceira coluna.');}});
+ await j.fala('valdete','Eu ia desistir, sabia? Todo mundo me dizia “aguarde”. Aí ele escreveu: “A senhora tem razão em se aborrecer. Eu também me aborreceria.”');
+ await j.narra('Naíra para de digitar. Ninguém ensina um programa a dizer isso. Ele leu em algum lugar.');
+ j.pista('A frase','“A senhora tem razão em se aborrecer. Eu também me aborreceria.” O assistente aprendeu isso com alguém.');
+ await j.humana('valdete','A promessa não valia, pelas regras da casa. Mas foi a casa que pôs o robô na porta. Valdete espera, com as doze folhas no colo.','O que você propõe?',[
+  {t:'Pedir a Dalva que autorize a devolução inteira, como exceção registrada.',m:'honra',d:'Pedi a Dalva que honrasse a promessa feita pelo assistente.',ef:{conf:6,rst:-3},faz:async()=>{await j.fala('dalva','Se ele fala com o nosso nome, a palavra é nossa. Autorizo. E escreva o motivo, para não virar costume.');}},
+  {t:'Explicar o erro e rever as tarifas, uma por uma, com ela.',m:'analisa',d:'Expliquei o erro do assistente e revi as tarifas com Valdete.',ef:{conf:3,cfm:5,ener:-3},faz:async()=>{await j.narra('Leva quarenta minutos. Três cobranças estavam erradas. Valdete confere a soma no papel e chega ao mesmo número.');}},
+  {t:'Explicar o erro e mostrar como registrar uma reclamação formal.',m:'ouve',d:'Mostrei a Valdete como registrar uma reclamação formal.',ef:{conf:1,cfm:5},faz:async()=>{await j.fala('valdete','Reclamar com número? Com prazo? Então eu quero.');}}],'promessa');
+},
+async j=>{
+ await cena(j,'tarde','14:20','015','Mesa 1');imp(j,'anselmo','cema');
+ await j.titulo('14:20','De onde ele tirou isso','Cema foi procurar na pasta de treino');
+ await j.fala('cema','O fornecedor pediu textos da casa, para ele aprender o nosso jeito. Alguém mandou a pasta “Cartas”. São quatrocentas. Todas de 1998 a 2004.');
+ await j.narra('Anselmo ajeita os óculos. Fica muito interessado na impressora.');
+ await j.fala('anselmo','Eram respostas a clientes. Eu ficava depois da hora. Achei que ninguém guardava. Quando vi a pasta na minha tela, apaguei.');
+ await j.q('e33q6',{ok:async()=>{await j.fala('cema','O senhor apagou a seta. As cartas continuam onde sempre estiveram.');},x:async()=>{await j.fala('cema','Era só um atalho, seu Anselmo. A pasta está inteira.');}},{marca:'atalho'});
+ await j.narra('A primeira carta começa assim: “A senhora tem razão em se aborrecer.”');
+ await j.fala('anselmo','Esta tem o nome errado: “carta final final 2”. Eu não sabia trocar.');
+ await j.q('e33q8',{ok:async()=>{await j.narra('Ele aperta a tecla. Digita “Para dona Valdete, 2001”. E olha para você, assustado com o que acabou de escrever.');},x:async()=>{await j.narra('Cema aponta a tecla. Ele digita “Para dona Valdete, 2001”. E para com a mão no ar.');}});
+ j.pista('Quatrocentas cartas','O assistente aprendeu a escrever com as cartas de Anselmo. Uma delas era para Valdete, em 2001.');
+},
+async j=>{
+ await cena(j,'tarde','15:40','021','Mesa 1');maq(j,'valdete','anselmo');
+ await j.titulo('15:40','A mesma letra','Valdete voltou. Esqueceu o guarda-chuva de propósito');
+ await j.fala('valdete','O robô também negou o meu limite, em dois segundos. Isso ele não pediu desculpas.');
+ await j.q('e33q7',{ok:async()=>{await j.fala('valdete','Uma pessoa vai olhar? Então eu espero. Por pessoa eu espero.');},x:async()=>{await j.fala('anselmo','A senhora pode pedir a revisão. A resposta pode até ser a mesma, mas precisa ser olhada de novo.');}},{marca:'revisao'});
+ await j.narra('Ela tira da carteira um papel dobrado em oito. É uma carta do banco, de 2001. Põe ao lado da folha do robô.');
+ await j.fala('valdete','Achei que ele tinha copiado a minha carta. Guardei porque foi a única vez que um banco me escreveu como gente.');
+ await j.narra('Anselmo reconhece a própria assinatura. Vinte e poucos anos depois, ela ainda está torta no mesmo lugar.');
+ await j.fala('anselmo','Fui eu, dona Valdete. O robô só estava me imitando.');
+ await j.fala('valdete','Pois ele imita bem. Mas o senhor não prometia dinheiro.');
+},
+async j=>{
+ const r=()=>j.m('robo');
+ await cena(j,'fim','17:10','---','até amanhã');maq(j,'cema','dalva');j.poe('anselmo',w(-8),-5.4,-60);
+ await j.titulo('17:10','O chapéu de flor','A semana de teste acabou');
+ await j.fala('cema','Vou mandar a nossa resposta ao fornecedor. São oito pessoas na conversa. Da última vez, só uma recebeu.');
+ await j.q('e33q5',{ok:async()=>{await j.fala('cema','A todos. Desta vez, ninguém vai poder dizer que não sabia.');},x:async()=>{await j.fala('cema','É “Responder a todos”. Oito pessoas, uma resposta só.');}});
+ await j.humana('dalva','Dalva precisa dizer o que será do Ipezinho. Ele ajuda quem chega às duas da manhã. E promete o que não pode. Ela pergunta a sua opinião.','O que você sugere?',[
+  {t:'Manter, avisando logo na primeira linha que ele é um programa e pode errar.',m:'avisa',d:'Sugeri manter o assistente, com aviso claro e saída para uma pessoa.',ef:{cfm:5,rst:3},faz:async()=>{await j.fala('dalva','E com um botão para chamar gente. Grande. Do tamanho do chapéu.');}},
+  {t:'Desligar até que alguém revise o que ele pode dizer.',m:'cala',d:'Sugeri desligar o assistente até haver revisão.',ef:{cfm:6,rst:-3},faz:async()=>{await j.narra('Cema desliga. Na tela, por um segundo, aparece: “Foi um prazer. Eu acho.”');}},
+  {t:'Pedir a Anselmo que volte a escrever algumas respostas, com o nome dele.',m:'carta',d:'Sugeri que Anselmo voltasse a responder aos clientes.',ef:{conf:6,ener:-2},faz:async()=>{await j.fala('anselmo','Uma hora por dia. E em papel, para quem quiser guardar.');}}],'robo');
+ await j.explora('Fique mais um pouco',[
+  {id:'ans',npc:'anselmo',rot:'Anselmo',faz:async()=>{
+   await j.fala('anselmo','Quatrocentas cartas. Eu achava que era tempo perdido. Minha mulher também achava.');
+   await j.narra(r()==='carta'?'Ele aponta o lápis. Já tem uma para responder.':'Ele imprime uma, dobra em oito e guarda na carteira.');j.ef({conf:4,ener:7});}},
+  {id:'dal',npc:'dalva',rot:'Dalva',livre:1,faz:async()=>{await j.fala('dalva','Sabe o que me assusta? Não é a máquina escrever como gente. É a gente ter passado a escrever como máquina.');}}]);
+ j.fim('O robô aprendeu a pedir desculpas com um homem que nunca soube que alguém tinha lido.');
+}]};
+
+/* ================= Caso 14: Salão do Atendimento ================= */
+EXPEDIENTES[34]={n:34,caso:14,nome:'A senha 62',questoes:qs(34,1,6,2,3,8,4,5,7),
+resumo:'Salão do Atendimento. Um casal quer se casar nas cadeiras da agência, onde os dois se conheceram com a mesma senha. A máquina não costuma errar. Cai: Libras e acessibilidade, Código do Consumidor, qualidade em serviços, prospecção, pronomes, contagem e inglês.',
+redacao:{tema:'Ser ouvido em outra língua: a inclusão das pessoas surdas nos serviços',apoio:['A Libras é reconhecida por lei desde 2002.','Muitos serviços ainda dependem de um parente para traduzir.','Proponha medidas para que a pessoa surda seja atendida diretamente.']},
+mudou:m=>[{dentro:'O casamento foi às 8h12, antes de abrir. A ata da agência registra: “cadeiras usadas: cinco”.',fora:'Cinco cadeiras atravessaram a rua e voltaram com arroz. Ninguém conseguiu tirar o arroz todo.',senha:'O casal foi chamado pelo painel, como qualquer cliente. A fila inteira se levantou.'}[m.festa],{antes:'Bené contou antes da cerimônia. Jandira respondeu com as mãos, e ninguém traduziu.',votos:'Bené contou nos votos. Jandira riu tanto que Dalva teve de repetir a pergunta.',guarda:'Bené não contou. Jandira pôs a senha 62 em um quadro e olha para ele de um jeito que o preocupa.'}[m.segredo]].filter(Boolean),
+fontes:[{caso:'A Libras na lei',rot:'oficial',txt:'Lei 10.436/2002, arts. 1º e 4º.',link:PL+'leis/2002/l10436.htm'},{caso:'O orçamento e o anúncio',rot:'oficial',txt:'Código de Defesa do Consumidor, arts. 35 e 40.',link:CDC},{caso:'Jandira, Bené e a senha 62',rot:'comum',txt:'Situação inventada.'}],
+cenas:[
+async j=>{
+ await cena(j,'manha','10:10','003','Mesa 3');fila(j,'cl2');sal(j,'jandira','bene');
+ await j.titulo('Caso 14','A senha 62','Salão do Atendimento. Uma segunda de maio');
+ await j.fala('jandira','Queremos marcar um casamento. O nosso. Aqui.');
+ await j.narra('O homem ao lado dela sorri e aponta duas cadeiras. Depois faz um movimento curto com as mãos, muito preciso.');
+ await j.fala('jandira','Ele disse que não precisa de decoração. Bené é surdo. Eu traduzo quando ele pede. Quando ele não pede, eu fico quieta. É difícil para mim.');
+ await j.narra('Um cliente da fila comenta alto que “mímica ele também sabe”. Dalva vem lá do fundo. Anda devagar, e isso é mau sinal.');
+ await j.q('e34q1',{ok:async()=>{await j.fala('dalva','É língua. Tem lei, tem gramática e, pelo que vejo, tem piada. Ele riu do senhor agora mesmo.');},x:async()=>{await j.fala('dalva','A lei reconhece como meio de comunicação e expressão. Mímica é o que o senhor está fazendo.');}},{marca:'libras'});
+ await j.fala('jandira','Faz dez anos. Nós dois sentados ali. O painel chamou a 62, e nós dois levantamos. A máquina tinha dado a mesma senha para os dois.');
+ j.pista('A senha 62','Há dez anos, a máquina deu o mesmo número a Jandira e a Bené.');
+},
+async j=>{
+ await cena(j,'manha','10:50','007','Mesa 3');sal(j,'jandira','teodora');j.poe('bene',5.4,9.4,0);
+ await j.titulo('10:50','O convite','Teodora foi convidada e já está corrigindo');
+ await j.fala('teodora','“Bené disse a Jandira que a sua senha era a 62.” Sua de quem? Isto é um convite ou uma investigação?');
+ await j.q('e34q6',{ok:async()=>{await j.fala('jandira','A dele. A minha também. Mas a dele primeiro. Foi ele quem me mostrou o papel.');},x:async()=>{await j.fala('teodora','“Sua” serve para os dois. “Dele” só serve para ele.');}},{marca:'dele'});
+ await j.narra('Bené, de longe, vê a palavra “senha” no convite. Desvia os olhos para o teto.');
+ await j.fala('jandira','E ainda há o bufê. Me deram um preço no dia primeiro. Hoje é dia oito, e o preço engordou.');
+ await j.q('e34q2',{ok:async()=>{await j.fala('jandira','Dez dias! Vou ligar agora. E vou falar devagar, para saborear.');},x:async()=>{await j.fala('cema','Sem prazo escrito, vale dez dias. A senhora está no oitavo.');}});
+},
+async j=>{
+ await cena(j,'tarde','13:20','012','Mesa 3');sal(j,'jandira','anselmo');j.poe('bene',5.4,9.4,0);
+ await j.titulo('13:20','Cinco cadeiras','O fotógrafo também resolveu mudar de ideia');
+ await j.fala('jandira','O anúncio dizia “álbum incluído”. Agora ele diz que álbum é coisa de antigamente.');
+ await j.q('e34q3',{ok:async()=>{await j.fala('jandira','Então eu escolho. Escolho o álbum. De antigamente é o que eu quero.');},x:async()=>{await j.fala('dalva','A escolha é da senhora: o álbum, outro igual ou o dinheiro de volta.');}});
+ await j.fala('anselmo','E a foto, como fica? São cinco cadeiras e cinco pessoas. Os noivos juntos, claro. Dá para arrumar de quantos jeitos?');
+ await j.q('e34q8',{ok:async()=>{await j.fala('anselmo','Quarenta e oito fotos. O fotógrafo vai merecer o dinheiro, afinal.');},x:async()=>{await j.fala('anselmo','Amarre os dois. São quatro peças. E, depois, troque um pelo outro.');}},{marca:'foto'});
+ await j.humana('jandira','Dalva gosta da ideia, mas uma agência não é salão de festas. Há segurança, horário e clientes esperando. Ela pede que você proponha um jeito.','Onde vai ser?',[
+  {t:'Nas próprias cadeiras, no sábado cedo, com autorização e a agência fechada ao público.',m:'dentro',d:'Propus o casamento nas cadeiras, com autorização e agência fechada.',ef:{cfm:5,conf:4,ener:-3},faz:async()=>{await j.fala('cema','Cinco pessoas, cinco crachás, e eu na porta. O bolo passa pelo detector.');}},
+  {t:'Na praça, levando as cinco cadeiras para fora.',m:'fora',d:'Propus levar as cadeiras para a praça.',ef:{conf:5,ener:-2},faz:async()=>{await j.narra('Rubens mede a porta com os braços. As cadeiras passam. Uma de cada vez, e de lado.');}},
+  {t:'Em um minuto, no horário normal, quando o painel chamar a 62.',m:'senha',d:'Propus a cerimônia quando o painel chamasse a senha 62.',ef:{conf:6,rst:-2},faz:async()=>{await j.narra('Jandira traduz para Bené. Ele não responde com as mãos. Só olha para o painel.');}}],'festa');
+},
+async j=>{
+ await cena(j,'tarde','15:00','020','Mesa 3');sal(j,'bene');
+ await j.titulo('15:00','O papel do chão','Jandira foi experimentar o vestido. Bené voltou sozinho');
+ await j.narra('Você se vira para ele, com o rosto à vista, e pergunta por escrito se ele quer um intérprete. Ele prefere escrever. Vocês passam uma folha de um lado para o outro.');
+ await j.narra('Bené escreve: “A máquina não errou.”');
+ await j.narra('“A minha senha era a 71. A dela era a 62. Uma senhora desistiu de esperar e deixou cair um papel velho, de outro dia. Também era 62. Eu peguei.”');
+ await j.narra('“Eu não ouvia o painel. Mas via a moça. Precisava de um motivo para levantar junto.”');
+ j.pista('A outra 62','A senha de Bené era a 71. Ele apanhou do chão uma 62 antiga para se levantar junto com Jandira.');
+ await j.humana('bene','Ele vira a folha e escreve no verso: “São dez anos contando essa história para todo mundo. O que eu faço?”','O que você escreve?',[
+  {t:'“Conte antes. É bonito, e ela merece saber primeiro.”',m:'antes',d:'Aconselhei Bené a contar a verdade antes do casamento.',ef:{conf:5,ener:-1},faz:async()=>{await j.narra('Ele lê, respira e guarda a folha no bolso da camisa, do lado esquerdo.');}},
+  {t:'“Conte nos votos. É a melhor parte da história.”',m:'votos',d:'Aconselhei Bené a contar a verdade nos votos.',ef:{conf:5,rst:1},faz:async()=>{await j.narra('Bené ri sem som. Escreve: “E se ela disser não?” Você escreve: “Aí você pega outra senha.”');}},
+  {t:'“Isso é seu. Só você sabe se pesa.”',m:'guarda',d:'Disse a Bené que o segredo era dele.',ef:{conf:3,ener:1},faz:async()=>{await j.narra('Ele pensa bastante. Escreve “pesa pouco” e sublinha “pouco”.');}}],'segredo');
+},
+async j=>{
+ await cena(j,'fim','16:40','---','até amanhã');sal(j,'dalva','rubens');
+ await j.titulo('16:40','A véspera','Cinco cadeiras limpas');
+ await j.fala('dalva','Eles queriam cinco minutos e esperavam ouvir um “não”. Olhe a cara dela quando saiu. Como se explica isso em uma reunião?');
+ await j.q('e34q4',{ok:async()=>{await j.fala('dalva','Esperava pouco e recebeu muito. Vou pôr isso no relatório. Com arroz em anexo.');},x:async()=>{await j.fala('dalva','É a conta entre o que se espera e o que se recebe. O preço nem entrou na história.');}});
+ await j.fala('rubens','Eu fiz a lista dos convidados que têm loja e não têm conta. Não falei com ninguém! Só fiz a lista.');
+ await j.q('e34q5',{ok:async()=>{await j.fala('dalva','Prospecção. Muito bem. E, no casamento, o senhor não prospecta. O senhor come bolo.');},x:async()=>{await j.fala('dalva','Procurar clientes é prospectar. Procurar clientes em casamento é falta de educação.');}});
+},
+async j=>{
+ const f=j.m('festa'),s=j.m('segredo');
+ if(f==='fora')await praca(j,'manha','09:00','jandira','bene','teodora');
+ else{await cena(j,'manha',f==='dentro'?'08:10':'11:02',f==='dentro'?'---':'062','Mesa 3');sal(j,'jandira','bene');j.poe('teodora',w(8.7),-8.6,-160);}
+ await j.titulo(f==='senha'?'11:02':'Sábado',f==='senha'?'Senha sessenta e dois':'O casamento','Todo mundo chegou cedo');
+ if(f==='senha')await j.narra('O painel pisca: 062. Duas pessoas se levantam. Depois, a fila inteira.');
+ else await j.narra(f==='dentro'?'Cema destranca a porta e finge que não está chorando. O detector apita por causa do bolo.':'As cinco cadeiras estão debaixo do ipê. Uma delas balança, a mesma que balançava lá dentro.');
+ await j.narra({antes:'Ele já contou, ontem à noite. Ela faz com as mãos um “seis” e um “dois” e encosta os dois no peito dele.',votos:'Bené conta com as mãos, bem devagar, para ela não perder nada: o papel velho, a 71, o chão. Jandira põe as mãos na boca. Depois, ri.',guarda:'Bené olha para o painel, para ela e para o chão. Não conta. Jandira aperta a mão dele, como quem guarda um lugar.'}[s]);
+ await j.fala('jandira','Eu escrevi um discurso. Naíra pôs em inglês para a minha prima.');
+ await j.q('e34q7',{ok:async()=>{await j.fala('teodora','Nunca reclamou. É a declaração de amor mais bancária que eu já li.');},x:async()=>{await j.fala('teodora','Se fosse ruim, ela teria reclamado. Ela nunca reclamou. Pense no que isso quer dizer.');}},{marca:'discurso'});
+ await j.explora('Fique para o bolo',[
+  {id:'jan',npc:'jandira',rot:'Jandira',faz:async()=>{
+   await j.fala('jandira','Quer saber um segredo? O papel dele era amarelo. O meu era branco. Eu vi no mesmo minuto.');
+   await j.narra(s==='guarda'?'Ela olha para Bené, do outro lado. “Um dia ele me conta. Eu espero. Tenho senha.”':'“Dez anos esperando ele me contar”, ela diz. “Quase perdi a paciência e me casei antes.”');j.ef({conf:5,ener:8});}},
+  {id:'ben',npc:'bene',rot:'Bené',livre:1,faz:async()=>{await j.narra('Ele ensina a você o sinal de “obrigado”. Sai da testa, com a mão aberta, e vem na sua direção.');}}]);
+ j.fim('A máquina nunca errou. Só ninguém tinha perguntado a ela.');
+}]};
+
+/* ================= Caso 15: Sala dos Juros ================= */
+EXPEDIENTES[35]={n:35,caso:15,nome:'O ônibus das Ipês',questoes:qs(35,7,1,2,3,4,6,5,8),
+resumo:'Sala dos Juros. O time de futebol feminino quer comprar um ônibus usado. Na lata do dinheiro faltam R$ 400,00, e a goleira sabe por quê. Cai: valor presente, SAC, Price, juros simples, divisão proporcional, prazo para reclamar de defeito, concordância e inglês.',
+redacao:{tema:'O esporte feminino e a falta de apoio: como mudar o jogo',apoio:['Muitos times de mulheres treinam sem patrocínio, transporte ou campo.','Faltam horários, dinheiro e transmissão.','Proponha medidas para garantir condições iguais.']},
+mudou:m=>[{prazo:'Keila contou ao time na sexta, como prometeu. Duas jogadoras já sabiam. Nenhuma tinha perguntado.',junto:'Socorro ouviu tudo sem interromper. Depois, disse que a mãe de goleira também joga no time.',caixa:'A lata ganhou um caderno. Quem precisar, anota. Keila foi a primeira a escrever.'}[m.lata],{assina:'Socorro assinou sozinha. O time assinou outra folha, prometendo não deixá-la sozinha.',associa:'As Ipês viraram associação, com ata e tudo. A goleira é a tesoureira.',aluga:'O time aluga o ônibus nos dias de jogo. Sobrou dinheiro para chuteiras.'}[m.papel]].filter(Boolean),
+fontes:[{caso:'O defeito escondido',rot:'oficial',txt:'Código de Defesa do Consumidor, art. 26, II e § 3º.',link:CDC},{caso:'Socorro, Keila e as Ipês',rot:'comum',txt:'Situação inventada. As taxas são só para as contas e não indicam oferta real.'}],
+cenas:[
+async j=>{
+ await praca(j,'manha','09:30','keila','socorro','teodora');
+ await j.titulo('Caso 15','O ônibus das Ipês','A praça, antes de abrir. Uma sexta de fevereiro');
+ await j.narra('Um ônibus azul, muito cansado, está parado na frente da agência. Tem uma placa de “vende-se” e um passarinho morando no retrovisor.');
+ await j.fala('socorro','Socorro. Capitã, tesoureira e, se Deus quiser, motorista. Somos vinte e duas. Vamos aos jogos a pé, de carona ou em cima de caminhão.');
+ await j.narra('A goleira segura uma lata de biscoito com as duas mãos. É o caixa do time. Ela não solta a lata nem para dar bom-dia.');
+ await j.fala('teodora','Vocês vão fazer rifa com este cartaz? Então me deixem ver o cartaz primeiro.');
+ await j.q('e35q7',{ok:async()=>{await j.fala('teodora','“Mais de uma jogadora pagou.” Parece errado e está certo. Gosto de gente assim.');},x:async()=>{await j.fala('teodora','Ache quem faz a ação. Faltaram, venderam-se, chegaram, agradecem. Só uma está em paz.');}},{marca:'cartaz'});
+ j.pista('As Ipês','Time de futebol feminino, com vinte e duas jogadoras e uma lata de biscoito como caixa.');
+},
+async j=>{
+ await cena(j,'manha','10:20','002','Juros');jur(j,'socorro','rubens');j.poe('keila',w(-9.7),-21,60);
+ await j.titulo('10:20','Quanto custa hoje','A loja só fala em prestação');
+ await j.fala('socorro','O homem da loja quer um pagamento daqui a um ano e outro daqui a dois. Perguntei o preço à vista. Ele mudou de assunto.');
+ await j.q('e35q1',{ok:async()=>{await j.fala('socorro','Doze mil. Era só dizer. Agora eu sei o que ele não quis dizer.');},x:async()=>{await j.fala('rubens','Traga uma de cada vez para hoje. Depois some. O preço é doze mil.');}},{marca:'avista'});
+ await j.fala('rubens','O banco pode emprestar os doze mil, em doze vezes. Pelo SAC, a parcela começa alta e vai descendo. Quer saber onde ela termina?');
+ await j.q('e35q2',{ok:async()=>{await j.fala('socorro','Mil e dez. Na última, eu pago dançando.');},x:async()=>{await j.fala('rubens','No fim, deve só mil. O juro é dez. Mil e dez.');}});
+ await j.fala('socorro','E a outra, a que é sempre igual? Quanto a gente paga só de juro?');
+ await j.q('e35q3',{ok:async()=>{await j.fala('socorro','Setecentos e noventa e quatro. Dá uns trinta bolos de rifa.');},x:async()=>{await j.fala('socorro','Some as doze e tire o que eu peguei. O que sobra é o juro.');}});
+},
+async j=>{
+ await cena(j,'manha','11:20','005','Juros');jur(j,'keila');
+ await j.titulo('11:20','A lata','Socorro foi ver os pneus');
+ await j.narra('Keila põe a lata na mesa. Conta as notas na sua frente. Conta de novo, como se o dinheiro pudesse ter mudado de opinião.');
+ await j.fala('keila','Tem de ter dois mil e trezentos. Tem mil e novecentos. Eu sei onde estão os quatrocentos.');
+ await j.fala('keila','Minha mãe precisava de um exame. Era para a mesma semana. Eu ia repor no dia cinco. Aí a oficina onde eu trabalho atrasou o salário.');
+ await j.fala('keila','Eu defendo pênalti. Não tenho medo de bola na cara. Disso eu tenho.');
+ j.pista('Quatrocentos reais','Keila usou dinheiro da lata para um exame da mãe. Quer repor, mas o salário atrasou.');
+ await j.humana('keila','O dinheiro é de vinte e duas pessoas. A lata estava com ela. Socorro volta em dez minutos e vai contar as notas.','O que você diz?',[
+  {t:'“Marque um dia para contar ao time, e cumpra. Hoje, diga que a conta não fechou.”',m:'prazo',d:'Aconselhei Keila a marcar um dia para contar tudo ao time.',ef:{conf:3,cfm:2},faz:async()=>{await j.fala('keila','Sexta. Antes do treino. Se eu contar depois, vou jogar mal.');}},
+  {t:'“Conte a Socorro agora. Se quiser, eu fico aqui do lado.”',m:'junto',d:'Fiquei ao lado de Keila enquanto ela contava a Socorro.',ef:{conf:6,ener:-4},faz:async()=>{await j.narra('Ela conta. Socorro não diz nada por um tempo. Depois, pergunta pelo resultado do exame, e só depois pelo dinheiro.');}},
+  {t:'“Proponha uma regra: quem precisar pega, anota e devolve. E comece por você.”',m:'caixa',d:'Sugeri a Keila que o time criasse uma regra para emergências.',ef:{conf:4,cfm:4},faz:async()=>{await j.fala('keila','Um caderno dentro da lata? Com o meu nome na primeira linha.');await j.narra('Ela escreve o próprio nome. A letra sai firme.');}}],'lata');
+},
+async j=>{
+ await cena(j,'tarde','14:00','011','Juros');jur(j,'socorro','anselmo');j.poe('rubens',w(-8.2),-13.4,-150);j.poe('keila',w(-9.7),-21,60);
+ await j.titulo('14:00','Mais dois times','A notícia do ônibus correu mais que o ônibus');
+ await j.fala('anselmo','Se guardarem a sobra a juros simples, dois e meio por cento ao mês, para render um quinto levam quanto tempo?');
+ await j.q('e35q4',{ok:async()=>{await j.fala('socorro','Oito meses. É um campeonato inteiro e mais as férias.');},x:async()=>{await j.fala('anselmo','Vinte dividido por dois e meio. Oito.');}});
+ await j.fala('socorro','O vôlei e o coral querem usar o ônibus também. O vôlei faz duas viagens; o coral, cinco; e nós, três. Como se divide sem briga?');
+ await j.q('e35q6',{ok:async()=>{await j.fala('socorro','Mil e oitocentos para nós. O coral paga mais. Também, eles levam cadeira.');},x:async()=>{await j.fala('anselmo','São dez viagens. Cada uma vale seiscentos. Vocês fazem três.');}},{marca:'divide'});
+ await j.humana('socorro','Falta decidir quem assina. O time não existe no papel: não tem registro nem conta. Socorro já está com a caneta na mão. Se as outras pararem de pagar, a dívida será só dela.','O que você mostra primeiro?',[
+  {t:'O risco de assinar sozinha, por escrito. E, se ela quiser mesmo assim, seguir.',m:'assina',d:'Expliquei a Socorro o risco de assinar sozinha.',ef:{rst:5,cfm:2,conf:1},faz:async()=>{await j.narra('Ela lê a folha do começo ao fim. Assina com o nome completo e, embaixo, desenha uma bola.');}},
+  {t:'O caminho para criar uma associação do time antes de comprar.',m:'associa',d:'Mostrei a Socorro o caminho de criar uma associação.',ef:{cfm:6,rst:-3},faz:async()=>{await j.fala('socorro','Estatuto, ata, cartório. É outro campeonato. Mas esse a gente joga junto.');}},
+  {t:'A conta de alugar um ônibus só nos dias de jogo.',m:'aluga',d:'Comparei com Socorro a compra e o aluguel do ônibus.',ef:{conf:4,rst:-4},faz:async()=>{await j.fala('rubens','São só três viagens por mês. Alugar sai mais barato. Eu não devia dizer isso às sextas.');}}],'papel');
+},
+async j=>{
+ const p=()=>j.m('papel');
+ await cena(j,'manha','10:40','006','Juros');jur(j,'socorro','cema');
+ await j.titulo('Quatro meses depois','A fumaça','Uma terça de junho');
+ await j.narra(p()==='aluga'?'O ônibus alugado soltou fumaça na estrada. O dono dele, que o comprou na mesma loja, pediu ajuda a Socorro. Ela já sabe onde fica a mesa.':'O ônibus soltou fumaça na subida da serra. O mecânico Marcos abriu o motor e achou uma peça com defeito de fábrica.');
+ await j.fala('socorro','A loja diz que o prazo acabou, porque já passaram quatro meses. Mas quem é que ia ver uma peça dentro do motor?');
+ await j.q('e35q5',{ok:async()=>{await j.fala('cema','O relógio só começou a andar ontem, com a fumaça. Escreva a reclamação hoje e peça o recibo.');},x:async()=>{await j.fala('cema','Defeito escondido conta de quando aparece. A senhora está no segundo dia, e não no quarto mês.');}},{marca:'motor'});
+ await j.narra('A loja trocou a peça na semana seguinte. O passarinho do retrovisor não se mudou.');
+},
+async j=>{
+ const l=j.m('lata'),p=j.m('papel');
+ await praca(j,'fim','17:40','naira','socorro','keila');
+ await j.titulo('17:40','Fora de casa','Domingo tem jogo a noventa quilômetros');
+ await j.fala('naira','A página do time agora é em duas línguas! A Keila escreve, e eu só mexo nas vírgulas.');
+ await j.q('e35q8',{ok:async()=>{await j.fala('socorro','Sem desculpas. Foi a frase que mais doeu no time.');},x:async()=>{await j.fala('naira','“Used to” é o que a gente fazia e não faz mais.');}},{marca:'pagina'});
+ await j.explora('Antes de elas irem',[
+  {id:'kei',npc:'keila',rot:'Keila',faz:async()=>{
+   await j.fala('keila',{prazo:'Contei na sexta. Fiquei esperando o grito. Aí a lateral disse: “E a sua mãe, está bem?”',junto:'Socorro nunca mais tocou no assunto. Só passou a perguntar da minha mãe todo dia.',caixa:'O caderno já tem quatro nomes. Todas devolveram. Uma devolveu com um bolo.'}[l]||'Minha mãe está bem. Vai ao jogo.');
+   await j.narra('A mãe dela está sentada no primeiro banco do ônibus, com a camisa 1 e uma almofada.');j.ef({conf:4,ener:8});}},
+  {id:'soc',npc:'socorro',rot:'Socorro',livre:1,faz:async()=>{await j.fala('socorro',p==='aluga'?'O motorista alugado torce para o outro time. Vai ser uma viagem longa.':'Tirei a carteira de ônibus. A prova foi mais fácil que marcar a centroavante de Serra Alta.');}}]);
+ j.fim('As Ipês perderam de dois a um. Mas chegaram na hora.');
+}]};
+
+/* ================= Caso 16: O Cofre ================= */
+EXPEDIENTES[36]={n:36,caso:16,nome:'Os dois Josés',questoes:qs(36,1,2,3,5,4,6,8,7),
+resumo:'O Cofre. O painel chama José Ferreira dos Santos, e dois homens se levantam. Há quinze anos, um recebe as cartas do outro. Cai: LGPD, cadastro de devedores, seguro, poupança, cooperativa de crédito, juros compostos, compreensão de texto e inglês.',
+redacao:{tema:'O valor da palavra escrita em um tempo de mensagens rápidas',apoio:['Cartas exigiam espera, espaço e cuidado.','Hoje se escreve mais, e cada texto é mais curto.','Discuta o que se ganhou e o que se perdeu.']},
+mudou:m=>[{verdade:'O professor contou tudo no mesmo dia. Zé pediu para ouvir a carta duas vezes.',pasta:'O professor entregou as cartas em uma pasta. Zé levou três noites para ler e não saiu para vender pão em uma delas.',filha:'O professor escreveu primeiro para Rita. Foi ela quem contou ao pai, por telefone, em um domingo.'}[m.conta],{pao:'Todo dia, às seis, chega um pão à porta do professor. A conta vai para o José certo.',carta:'Os dois escrevem para Rita, na mesma folha. Ela diz que reconhece a letra de cada um.',nome:'Os cadastros agora têm uma observação: “Confira a data de nascimento. São dois, e são amigos.”'}[m.depois]].filter(Boolean),
+fontes:[{caso:'O dado errado no cadastro',rot:'oficial',txt:'LGPD, art. 18, III.',link:LGPD},{caso:'O aviso do cadastro de devedores',rot:'oficial',txt:'Código de Defesa do Consumidor, art. 43, § 2º.',link:CDC},{caso:'Os dois Josés e Rita',rot:'comum',txt:'Situação inventada. As cartas foram escritas para este jogo. O jogo não recomenda investimento, seguro nem banco.'}],
+cenas:[
+async j=>{
+ await cena(j,'manha','10:05','002','Cofre');cof(j,'ze','josef');
+ await j.titulo('Caso 16','Os dois Josés','O Cofre. Uma quinta de julho');
+ await j.narra('O painel chama a senha 002. Você lê o nome em voz alta: José Ferreira dos Santos. Dois homens entram juntos na sala.');
+ await j.fala('ze','Sou eu. Da padaria.');
+ await j.fala('josef','Sou eu. Da escola. Quer dizer, já fui.');
+ await j.narra('Os dois se olham. Um tem farinha na sobrancelha. O outro tem uma caneta em cada bolso. Nenhum dos dois parece surpreso.');
+ await j.fala('ze','Então é o senhor que recebe a minha conta de luz.');
+ await j.fala('josef','E o senhor, as minhas revistas de palavras cruzadas. Voltavam preenchidas.');
+ await j.narra('Cema confere cada documento em separado. O endereço do professor está no cadastro do padeiro.');
+ await j.q('e36q1',{ok:async()=>{await j.fala('cema','Corrigido. Um cadastro para cada José. Já era tempo.');},x:async()=>{await j.fala('cema','Ele não quer ver nem vender. Quer consertar. É um direito dele.');}},{marca:'cadastro'});
+ j.pista('Mesmo nome','Dois clientes se chamam José Ferreira dos Santos. O endereço de um estava no cadastro do outro.');
+},
+async j=>{
+ await cena(j,'manha','10:50','004','Cofre');cof(j,'ze','cema');
+ await j.titulo('10:50','O forno negado','O professor foi esperar lá fora, por educação');
+ await j.fala('ze','Fui comprar um forno. A moça disse que o meu nome estava sujo. Meu nome tem farinha. Sujo nunca esteve.');
+ await j.q('e36q2',{ok:async()=>{await j.fala('ze','Por escrito! Vai ver que escreveram. E a carta foi parar no professor.');},x:async()=>{await j.fala('cema','Tinham de avisar o senhor por escrito, antes de ser uma surpresa no balcão.');}});
+ await j.narra('Você vê na tela de quem é a dívida. Não é de Zé. Também não pode dizer a ele de quem é.');
+ await j.fala('cema','Vamos pedir a correção, com os documentos do senhor. O resto é informação de outra pessoa, e eu não posso contar.');
+ await j.fala('ze','Não precisa. Eu sei fazer conta de um mais um. Só não vou dizer nada a ele.');
+ j.pista('A dívida trocada','Zé foi cobrado por uma dívida que não é dele. O banco não pode dizer de quem ela é.');
+},
+async j=>{
+ await cena(j,'manha','11:40','007','Cofre');cof(j,'ze','rubens');
+ await j.titulo('11:40','Farinha e contas','Já que Zé está aqui');
+ await j.fala('ze','A perua bateu em um poste. O poste está bem. O conserto dela é cinco mil. Tenho seguro, mas falaram em franquia.');
+ await j.q('e36q3',{ok:async()=>{await j.fala('ze','Mil e quinhentos meus e o resto deles. O poste não paga nada?');},x:async()=>{await j.fala('rubens','A primeira parte é do senhor. O seguro paga daí para cima.');}});
+ await j.fala('ze','Outra. Pus mil na poupança no dia dez e tirei no dia nove. Um mês! E não veio um centavo.');
+ await j.q('e36q5',{ok:async()=>{await j.fala('ze','Por um dia? É como tirar o pão do forno um minuto antes.');},x:async()=>{await j.fala('rubens','Faltou o aniversário. A poupança só paga quando o mês se completa.');}},{marca:'aniversario'});
+ await j.narra('Quando ele abre a carteira, aparece a foto de uma moça de beca.');
+ await j.fala('ze','Rita. Estuda longe. Aos dezessete, brigou comigo e foi embora. Passou meses sem dar notícia. Depois voltou, sozinha, sem eu pedir. Nunca entendi.');
+},
+async j=>{
+ await cena(j,'tarde','14:10','013','Cofre');fundo(j,'josef','anselmo');
+ await j.titulo('14:10','O que chegou por engano','O professor pediu para falar em um lugar fechado');
+ await j.fala('josef','A dívida é minha. Já desconfiava. Vou pagar hoje. Tenho um dinheiro na cooperativa. Lá eu não sou só cliente, sabia?');
+ await j.q('e36q4',{ok:async()=>{await j.fala('anselmo','Dono, com um voto. O senhor e o homem mais rico de lá valem o mesmo na assembleia.');},x:async()=>{await j.fala('anselmo','Quem é associado é dono. E vota uma vez só, tenha muito ou pouco.');}});
+ await j.narra('Ele paga. Guarda o recibo. Não se levanta. Põe na mesa um maço de envelopes, presos com elástico de escritório.');
+ await j.fala('josef','Isto também chegou por engano. Há quinze anos. São onze cartas de uma menina para o pai. Abri a primeira sem olhar direito o nome. O nome era o meu.');
+ await j.fala('josef','Eu devia ter devolvido. Fui à padaria duas vezes. Na segunda, comprei pão. Mas a menina escrevia que, se ninguém respondesse até o Natal, não escreveria mais.');
+ await j.narra('Ele tira do bolso uma cópia, feita com papel-carbono. É a resposta que ele mandou.');
+ await j.q('e36q6',{ok:async()=>{await j.fala('josef','Pus o número do ônibus embaixo. E o horário. Professor sempre dá o horário.');},x:async()=>{await j.fala('josef','Ela estava longe. O que não tinha ido embora era o resto.');}},{marca:'carta'});
+ j.pista('Onze cartas','As cartas de Rita foram para o José errado. Ele respondeu, e ela voltou para casa.');
+ await j.humana('josef','Ele abriu cartas que não eram dele e nunca contou. Também foi por causa dele que Rita voltou. Zé está lá fora, comendo o próprio pão.','O que você diz ao professor?',[
+  {t:'“Conte hoje. Ele está a vinte passos daqui.”',m:'verdade',d:'Incentivei o professor a contar tudo a Zé no mesmo dia.',ef:{conf:5,ener:-3},faz:async()=>{await j.narra('Ele conta os passos em voz baixa. São dezenove.');}},
+  {t:'“Entregue as cartas. Elas contam melhor do que o senhor.”',m:'pasta',d:'Sugeri ao professor entregar as cartas a Zé.',ef:{conf:5,cfm:2},faz:async()=>{await j.narra('Você arranja uma pasta. O professor põe as cartas em ordem de data e, por último, a cópia da dele.');}},
+  {t:'“As cartas são de Rita. Pergunte a ela primeiro.”',m:'filha',d:'Lembrei ao professor que as cartas eram de Rita.',ef:{cfm:5,conf:3},faz:async()=>{await j.fala('josef','Tem razão. É a segunda vez que eu ia decidir por ela.');}}],'conta');
+},
+async j=>{
+ const c=j.m('conta');
+ await cena(j,'tarde','15:30','019','Cofre');fundo(j,'ze','josef');j.poe('anselmo',w(7.6),-16,40);
+ await j.titulo(c==='filha'?'Na semana seguinte':'15:30','Dezenove passos','Dois homens com o mesmo nome');
+ if(c==='verdade'){await j.narra('O professor conta tudo de pé, como em uma prova oral. Zé ouve com o pão na mão.');await j.fala('ze','Quinze anos eu achei que ela tinha voltado porque sentiu falta do pão.');}
+ else if(c==='pasta'){await j.narra('Zé abre a pasta. Reconhece a letra antes do nome. Senta-se devagar.');await j.fala('ze','Onze. Ela me escreveu onze. E eu dizendo a todo mundo que ela não tinha escrito nenhuma.');}
+ else{await j.narra('Rita respondeu ao professor em um dia e ligou para o pai no domingo. Zé chega com a data anotada na mão, a caneta.');await j.fala('ze','Ela me contou. Disse que tem dois pais com o mesmo nome e que um deles escreve melhor.');}
+ await j.fala('josef','Eu lhe devo desculpas.');
+ await j.fala('ze','O senhor me deve onze cartas. E eu lhe devo uma filha. Não sei fazer essa conta.');
+ await j.narra('Ficam em silêncio. Anselmo, que não aguenta silêncio, oferece outra conta.');
+ await j.fala('anselmo','O senhor perguntou, de manhã, sobre aquela aplicação para o forno. Dez mil, com um saque no meio do caminho.');
+ await j.q('e36q8',{ok:async()=>{await j.fala('ze','Tirei mil, e ele voltou a onze. Esse dinheiro tem saudade de casa.');},x:async()=>{await j.fala('anselmo','Pare no dia do saque. Sobram dez mil. Só então conte o segundo ano.');}},{marca:'saque'});
+},
+async j=>{
+ const c=j.m('conta');
+ await praca(j,'fim','17:30','ze','naira','josef');
+ await j.titulo('17:30','Um banco para dois','O último pão do dia');
+ await j.fala('naira','A Rita me deixou ler o trabalho dela da faculdade! É em inglês. É sobre vocês. Posso?');
+ await j.q('e36q7',{ok:async()=>{await j.fala('ze','O homem errado. Está aí, comendo o meu pão.');},x:async()=>{await j.fala('naira','“The wrong man” foi quem recebeu por engano. E foi o único que respondeu.');}},{marca:'rita'});
+ await j.humana('ze','Os cadastros estão certos. A partir de amanhã, cada carta vai para o seu dono. Zé olha para o professor e pergunta a você: “E agora, a gente nunca mais se vê?”','O que você sugere?',[
+  {t:'Que o professor tome café na padaria.',m:'pao',d:'Sugeri que o professor tomasse café na padaria de Zé.',ef:{conf:5,ener:2},faz:async()=>{await j.fala('ze','Às seis. Se vier às sete, só tem o de ontem.');}},
+  {t:'Que os dois escrevam juntos para Rita.',m:'carta',d:'Sugeri que os dois escrevessem juntos para Rita.',ef:{conf:6},faz:async()=>{await j.fala('ze','Eu falo, ele escreve.');await j.fala('josef','Não. O senhor escreve. Eu só ponho o selo.');}},
+  {t:'Que ponham um aviso no cadastro, para ninguém mais trocar os dois.',m:'nome',d:'Sugeri uma observação no cadastro dos dois Josés.',ef:{cfm:5,conf:2},faz:async()=>{await j.narra('Os dois ditam o aviso juntos. Discutem dez minutos sobre a palavra “amigos”. Ela fica.');}}],'depois');
+ await j.explora('Fique mais um pouco',[
+  {id:'jos',npc:'josef',rot:'O professor',faz:async()=>{
+   await j.fala('josef','Nunca tive filhos. Tive onze cartas. Eu as lia no Natal.');
+   await j.narra(c==='pasta'?'Zé tira a pasta de baixo do braço. Separa a primeira carta e a devolve ao professor. “Esta fica com o senhor.”':'Zé parte o pão ao meio e dá a ele a metade maior. Os dois fingem que são iguais.');j.ef({conf:5,ener:8});}},
+  {id:'ze1',npc:'ze',rot:'Zé',livre:1,faz:async()=>{await j.fala('ze','Sabe por que me chamo José? Era o único nome que o meu pai sabia escrever.');}}]);
+ j.fim('Amanhã o carteiro vai acertar os dois endereços. Ninguém sabe se isso é uma boa notícia.');
+}]};
+})();
+</script>
 <script>/* Tutores e conduta. As faltas vêm do art. 482 da CLT. A escada de medidas segue a norma de controle disciplinar do Banco do Brasil publicada pela CGU (versão de 2017 a 2019, pode ter mudado). */
 window.CLT482={link:'https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm',norma:'https://repositorio.cgu.gov.br/bitstream/1/33565/8/BB_IN_383_Controle_Disciplinar.pdf',
  al:{a:'ato de improbidade, que é desonestidade',b:'mau procedimento',c:'negociação habitual por conta própria, sem permissão ou em prejuízo do serviço',e:'desídia, que é o descuido com o trabalho',h:'ato de indisciplina, que é descumprir as regras da empresa',j:'ato lesivo da honra de alguém, em serviço'}};
@@ -6166,8 +6728,8 @@ function telaCria(){const n={nome:S?S.nome:E.nome||'',pron:S?S.pron:0};tela(`<h1
  $$('[data-p]',TL).forEach(b=>b.onclick=()=>{n.pron=+b.dataset.p;$$('[data-p]',TL).forEach(x=>x.setAttribute('aria-pressed',x===b));});$('#vol').onclick=()=>S?telaInicioJogo():some();
  const salva=dep=>{n.nome=$('#nome').value.trim().slice(0,18);if(!n.nome){$('#nome').focus();$('#nome').placeholder='Escreva um nome para começar';return;}if(S)Object.assign(S,n);else S={...n,prim:{},quadro:{},diarios:{},feitos:{},marcas:{},cks:{}};E.nome=n.nome;grava();dep();};$('#vai').onclick=()=>salva(telaInicioJogo);$('#cvis').onclick=()=>salva(mudaVisual);}
 function mudaVisual(){some();personagem(telaInicioJogo);}
-function telaInicioJogo(){if(!S)return telaCria();run=null;barra();fecha();W3.encerra();document.body.classList.remove('jogando');const due=vencidos().length,prontos=EXPEDIENTES.filter(Boolean),prox=(prontos.find(p=>S.cks[p.n])||prontos.find(p=>!S.feitos[p.n])||prontos[prontos.length-1]).n;
- tela(`<h1>Olá, ${esc(S.nome)}</h1><p>Escolha um expediente. Você atende pessoas, decide o que fazer e vê a consequência. As questões da prova aparecem no meio do caso.</p>${due?`<button type="button" class="chama" data-a="quadro"><b>${due} ${due===1?'pendência voltou':'pendências voltaram'} ao mural</b><span>Revise antes do próximo expediente.</span></button>`:''}${bloqueio()}${chamaTutor()}${botaoApp()}<div class="modos"><button type="button" data-a="treino"><b>Modo Treino</b><span>Só questões, por matéria</span></button><button type="button" data-a="prova"><b>Modo Prova</b><span>${temProva()?(S.prova?'Continuar a prova parada':'Misturadas, com relógio'):'Abre com os próximos expedientes'}</span></button><button type="button" data-a="painel"><b>Painel</b><span>O que já sei e o que falta</span></button></div><div class="pls">${prontos.map(p=>{const ini=p.mis===1?'<h2>Missões do Edital</h2><p>Oito histórias curtas com os temas que faltavam do edital de 2022 e três temas prováveis. Em cada uma há uma escolha de conduta que vai para a sua ficha.</p>':p.caso===1?'<h2>Casos do Palácio</h2><p>Doze histórias novas, três em cada sala. Acontecem no meio do ano, podem ser jogadas em qualquer ordem e não mudam o final.</p>':'';const ck=S.cks[p.n],d=S.diarios[p.n],ok=S.feitos[p.n],nt=d?p.questoes.filter(i=>d.prim[i]===QUESTOES[i].g).length:0;return ini+`<details class="p1"${p.n===prox?' open':''}><summary><b>${p.mis||p.caso||p.n}</b><span>${esc(p.nome)}<small>${ck?'Em andamento':d?nt+' de '+p.questoes.length+' na primeira resposta'+(ok?'':' (só questões)'):'Novo'}</small></span></summary><p>${esc(p.resumo)}</p>${p.aviso?`<p class="nota">Aviso de tema: ${esc(p.aviso)}</p>`:''}<div class="pe">${p.mis&&fechada()?'<p class="nota">Fechada até a aula de retorno. As questões continuam abertas.</p>':`${ck?`<button type="button" class="ok" data-a="cont" data-n="${p.n}">Continuar de onde parei</button>`:''}<button type="button" class="ok${ck?' sec':''}" data-a="novo" data-n="${p.n}">${ck?'Recomeçar':ok?'Jogar de novo':p.mis?'Começar a missão':'Começar o expediente'}</button>`}<button type="button" class="ok sec" data-a="dir" data-n="${p.n}">Ir direto para as questões</button>${d?`<button type="button" class="ok sec" data-a="dia" data-n="${p.n}">Ler o diário</button>`:''}</div></details>`;}).join('')}</div><p class="nota">${esc(EDITAL.aviso)} Conferido em ${EDITAL.conferido}. ${prontos.length<12?`A história terá 12 expedientes: ${prontos.length} já estão aqui.`:`São 12 expedientes com 4 finais, mais 12 Casos do Palácio e 8 Missões do Edital.${Object.keys(S.finais||{}).length?' Finais que você já viu: '+Object.keys(S.finais).map(k=>FINAIS[k].nome).join(', ')+'.':''}`}</p><div class="pe"><button type="button" class="ok sec" data-a="quadro">Mural de Pendências</button><button type="button" class="ok sec" data-a="tut">Tutores</button><button type="button" class="ok sec" data-a="fic">Minha ficha</button><button type="button" class="ok sec" data-a="pass">Passear pelo prédio</button><button type="button" class="ok sec" data-a="per">Meu personagem</button><button type="button" class="ok sec" data-a="vis">Mudar nome</button><button type="button" class="ok sec" data-a="cred">Sobre o jogo</button><button type="button" class="ok sec" data-a="apaga">Apagar a história</button></div>`);
+function telaInicioJogo(){if(!S)return telaCria();run=null;barra();fecha();W3.encerra();document.body.classList.remove('jogando');const due=vencidos().length,prontos=EXPEDIENTES.filter(Boolean).sort((a,b)=>(a.mis?2:a.caso?1:0)-(b.mis?2:b.caso?1:0)),prox=(prontos.find(p=>S.cks[p.n])||prontos.find(p=>!S.feitos[p.n])||prontos[prontos.length-1]).n;
+ tela(`<h1>Olá, ${esc(S.nome)}</h1><p>Escolha um expediente. Você atende pessoas, decide o que fazer e vê a consequência. As questões da prova aparecem no meio do caso.</p>${due?`<button type="button" class="chama" data-a="quadro"><b>${due} ${due===1?'pendência voltou':'pendências voltaram'} ao mural</b><span>Revise antes do próximo expediente.</span></button>`:''}${bloqueio()}${chamaTutor()}${botaoApp()}<div class="modos"><button type="button" data-a="treino"><b>Modo Treino</b><span>Só questões, por matéria</span></button><button type="button" data-a="prova"><b>Modo Prova</b><span>${temProva()?(S.prova?'Continuar a prova parada':'Misturadas, com relógio'):'Abre com os próximos expedientes'}</span></button><button type="button" data-a="painel"><b>Painel</b><span>O que já sei e o que falta</span></button></div><div class="pls">${prontos.map(p=>{const ini=p.mis===1?'<h2>Missões do Edital</h2><p>Oito histórias curtas com os temas que faltavam do edital de 2022 e três temas prováveis. Em cada uma há uma escolha de conduta que vai para a sua ficha.</p>':p.caso===1?'<h2>Casos do Palácio</h2><p>Dezesseis histórias, quatro em cada sala. Acontecem no meio do ano, podem ser jogadas em qualquer ordem e não mudam o final.</p>':'';const ck=S.cks[p.n],d=S.diarios[p.n],ok=S.feitos[p.n],nt=d?p.questoes.filter(i=>d.prim[i]===QUESTOES[i].g).length:0;return ini+`<details class="p1"${p.n===prox?' open':''}><summary><b>${p.mis||p.caso||p.n}</b><span>${esc(p.nome)}<small>${ck?'Em andamento':d?nt+' de '+p.questoes.length+' na primeira resposta'+(ok?'':' (só questões)'):'Novo'}</small></span></summary><p>${esc(p.resumo)}</p>${p.aviso?`<p class="nota">Aviso de tema: ${esc(p.aviso)}</p>`:''}<div class="pe">${p.mis&&fechada()?'<p class="nota">Fechada até a aula de retorno. As questões continuam abertas.</p>':`${ck?`<button type="button" class="ok" data-a="cont" data-n="${p.n}">Continuar de onde parei</button>`:''}<button type="button" class="ok${ck?' sec':''}" data-a="novo" data-n="${p.n}">${ck?'Recomeçar':ok?'Jogar de novo':p.mis?'Começar a missão':'Começar o expediente'}</button>`}<button type="button" class="ok sec" data-a="dir" data-n="${p.n}">Ir direto para as questões</button>${d?`<button type="button" class="ok sec" data-a="dia" data-n="${p.n}">Ler o diário</button>`:''}</div></details>`;}).join('')}</div><p class="nota">${esc(EDITAL.aviso)} Conferido em ${EDITAL.conferido}. ${prontos.length<12?`A história terá 12 expedientes: ${prontos.length} já estão aqui.`:`São 12 expedientes com 4 finais, mais 16 Casos do Palácio e 8 Missões do Edital.${Object.keys(S.finais||{}).length?' Finais que você já viu: '+Object.keys(S.finais).map(k=>FINAIS[k].nome).join(', ')+'.':''}`}</p><div class="pe"><button type="button" class="ok sec" data-a="quadro">Mural de Pendências</button><button type="button" class="ok sec" data-a="tut">Tutores</button><button type="button" class="ok sec" data-a="fic">Minha ficha</button><button type="button" class="ok sec" data-a="pass">Passear pelo prédio</button><button type="button" class="ok sec" data-a="per">Meu personagem</button><button type="button" class="ok sec" data-a="vis">Mudar nome</button><button type="button" class="ok sec" data-a="cred">Sobre o jogo</button><button type="button" class="ok sec" data-a="apaga">Apagar a história</button></div>`);
  ligaTutor(telaInicioJogo);const rt=$('[data-ret]',TL);if(rt)rt.onclick=aulaRetorno;const vai=r=>{SOM.ini();W3.desloca(0,0);some();pronta(r);};const A={tut:()=>telaTutores(),fic:()=>telaFicha(),treino:()=>telaTreino(),prova:()=>temProva()?telaProva():telaSemProva(),painel:()=>telaPainel(),cont:n=>vai(S.cks[n]),novo:n=>vai(novoRun(n)),dir:n=>vai(novoRun(n,true)),dia:n=>diario(S.diarios[n]),quadro:()=>telaQuadro().then(telaInicioJogo),pass:some,per:mudaVisual,vis:telaCria,cred:telaCred,apaga:(n,b)=>{if(b.dataset.c){delete E.prog.jogo;S=null;grava();some();}else{b.dataset.c=1;b.textContent='Toque de novo para apagar tudo';}}};
  $$('[data-a]',TL).forEach(b=>b.onclick=()=>A[b.dataset.a](+b.dataset.n,b));}
 function telaCred(){tela('<h1>Sobre o jogo</h1><p>O prédio, as pessoas, a música e os sons foram feitos por código para este jogo. O 3D usa a biblioteca Three.js, de licença livre MIT. Copyright 2010-2023 Three.js Authors. A letra é a Saira Semi Condensed, de licença livre OFL.</p><p>As leis vêm do Planalto. As resoluções vêm do Banco Central. Conferido em '+EDITAL.conferido+'. Toda questão com o selo “Criada para treino” foi escrita para o jogo, no estilo da '+EDITAL.banca+', e não caiu em prova.</p><p>O Banco Umbuzeiro, a cidade de Poço dos Ipês e todas as pessoas são inventados. O jogo não tem ligação com o Banco do Brasil.</p><p>Este jogo é para estudo. Ele não recomenda banco, empréstimo nem investimento, e nunca pede CPF, conta ou senha.</p><div class="pe"><button type="button" class="ok" data-f>Voltar</button></div>');espFecha().then(telaInicioJogo);}

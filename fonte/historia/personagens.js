@@ -41,6 +41,13 @@ duda:{nome:'Duda',cargo:'Neta de seu Otílio',cor:'#2f7a6a',ap:{pele:'#c98f68',c
 amparo:{nome:'Amparo',cargo:'Limpeza, turno da noite',cor:'#5a4a8a',ap:{pele:'#6f4630',cab:'trancas',corCab:'#2a2320',camisa:'#b8a8e0',calca:'#4a4a6a',cracha:'#2f5546',alt:.97}},
 neide:{nome:'Neide',cargo:'Doceira',cor:'#b0543a',ap:{pele:'#b97a56',cab:'coque',corCab:'#4a3a34',camisa:'#f4d8c0',saia:'#a04a3a',calca:'#a04a3a',brinco:'#e2b05a',barriga:1.08}},
 jamile:{nome:'Jamile',cargo:'Filha de Neide',cor:'#2f6a8a',ap:{pele:'#b97a56',cab:'longo',corCab:'#1c1412',camisa:'#dfe6ea',casaco:'#2f6a8a',calca:'#33404a',oculos:'#2b2320'}},
+valdete:{nome:'Valdete',cargo:'Cliente',cor:'#7a3a5a',ap:{pele:'#c98f68',cab:'cachos',corCab:'#a8a29a',camisa:'#e8c0c8',casaco:'#7a3a5a',calca:'#3a3f4a',oculos:'#5a2f45',brinco:'#e8e0d0',alt:.95}},
+jandira:{nome:'Jandira',cargo:'Noiva',cor:'#b0543a',ap:{pele:'#6f4630',cab:'black',corCab:'#17110f',camisa:'#f0c85a',saia:'#b0543a',calca:'#b0543a',brinco:'#e2b05a'}},
+bene:{nome:'Bené',cargo:'Noivo',cor:'#2f5a7a',ap:{pele:'#8a5638',cab:'curto',corCab:'#1c1412',barba:'#1c1412',camisa:'#a8c8e0',calca:'#33404a',alt:1.05}},
+socorro:{nome:'Socorro',cargo:'Capitã das Ipês',cor:'#8a6a10',ap:{pele:'#a56b47',cab:'coque',corCab:'#1c1412',camisa:'#f0c030',calca:'#1f3f8a',larg:1.06}},
+keila:{nome:'Keila',cargo:'Goleira das Ipês',cor:'#2f7a4a',ap:{pele:'#4f3021',cab:'trancas',corCab:'#15100e',camisa:'#5ab07a',calca:'#23303a',alt:1.07}},
+ze:{nome:'Zé',cargo:'José, o padeiro',cor:'#8a5a2f',ap:{pele:'#c98f68',cab:'calvo',corCab:'#6a5a4a',barba:'#6a5a4a',camisa:'#f4ead4',calca:'#5a4a3a',barriga:1.14}},
+josef:{nome:'Professor José',cargo:'José, o professor',cor:'#4a4a7a',ap:{pele:'#6f4630',cab:'curto',corCab:'#cfcac0',camisa:'#dfe6ea',casaco:'#6a5a42',calca:'#3a3a44',oculos:'#2b2320',alt:1.02}},
 cl1:{nome:'Cliente',cargo:'',cor:'#666',ap:{pele:'#e0ad86',cab:'longo',corCab:'#7a4a28',camisa:'#d9b05a',calca:'#4a5668'}},
 olga:{nome:'Olga',cargo:'Cliente',cor:'#5a4a7a',ap:{pele:'#c98f68',cab:'cachos',corCab:'#3a2118',camisa:'#c98ab0',calca:'#3f4a66',brinco:1,rodas:1}},
 cl2:{nome:'Cliente',cargo:'',cor:'#666',ap:{pele:'#4f3021',cab:'raspado',corCab:'#15100e',camisa:'#8fb0a5',calca:'#4a4338',barriga:1.15}},
@@ -50,6 +57,7 @@ cl5:{nome:'Passante',cargo:'',cor:'#666',ap:{pele:'#f0c9ab',cab:'cachos',corCab:
 };
 /* Palavra difícil: toque nela no jogo para ler a explicação */
 window.GLOSSARIO={
+'franquia':'No seguro, é a parte do prejuízo que fica com o segurado. A seguradora paga o que passar dela.',
 'Banco Central':'O órgão que cuida do dinheiro do país: controla a inflação, autoriza bancos a funcionar e os fiscaliza. Não abre conta para você.',
 'Sistema Financeiro Nacional':'O conjunto de todos que mexem com dinheiro dos outros no país: quem faz as regras, quem fiscaliza e quem atende.',
 'CMN':'Conselho Monetário Nacional. Faz as regras gerais do sistema financeiro. São três pessoas: o ministro da Fazenda, o do Planejamento e o presidente do Banco Central.',
