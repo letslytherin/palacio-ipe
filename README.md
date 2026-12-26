@@ -4,6 +4,7 @@ Jogo de estudo em 3D para Escriturário (Agente Comercial), com base no edital d
 
 - Atenda pessoas, escolha o que fazer em cada situação e responda às questões do concurso no meio do caso.
 - São 12 expedientes com 4 finais e 16 Casos do Palácio, quatro em cada sala, mais 8 Missões do Edital, e ainda 40 questões só de treino: 352 questões criadas para treino.
+- Hoje: o que fazer em cada dia, na ordem, conforme o tempo (15 min, 30 min ou 1 hora). São 12 fases (`fonte/historia/fases.js`), com aula antes de cada história e cinco questões no fim. A ordem é sugestão do jogo, não do edital, e nada fica trancado.
 - Três erros no mesmo tema chamam um tutor, com aula curta. São 43 aulas.
 - As missões têm escolhas de conduta, com advertência, suspensão e demissão. As faltas vêm do art. 482 da CLT.
 - O editor "Meu personagem" tem corpo, rosto, cabelo, roupa, acessórios e quatro visuais salvos (`fonte/visual.js`).
