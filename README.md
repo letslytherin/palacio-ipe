@@ -3,7 +3,7 @@
 Jogo de estudo em 3D para Escriturário (Agente Comercial), com base no edital de 2022. O edital novo ainda não saiu. Jogue em https://letslytherin.github.io/palacio-ipe/ toque em "Salvar app" para instalar no aparelho, ou baixe `palacio-ipe.html`, que também funciona sem internet.
 
 - Atenda pessoas, escolha o que fazer em cada situação e responda às questões do concurso no meio do caso.
-- São 12 expedientes com 4 finais e 16 Casos do Palácio, quatro em cada sala, mais 8 Missões do Edital, 12 missões do Setor de Vendas e ainda 40 questões só de treino: 412 questões criadas para treino, mais 29 de provas reais de vendas.
+- São 12 expedientes com 4 finais e 16 Casos do Palácio, quatro em cada sala, mais 20 Missões do Edital, 12 missões do Setor de Vendas e ainda 40 questões só de treino: 460 questões criadas para treino, mais 29 de provas reais de vendas.
 - Início por tema (`fonte/temas.js`): ao abrir, o jogo pergunta o que a pessoa quer estudar, com os temas do edital de 2022. A escolha leva ao setor do tema e monta um roteiro com aula, missões e dez questões. Se ela quiser, entram três questões e uma história de outros temas.
 - Setor de Vendas (`fonte/vendas.js`, missões 37 a 48): fica no Salão do Atendimento e só trata de Vendas e Negociação, com foco em termos parecidos. Tem o jogo “Qual é qual?”, resumo e aulas.
 - Aviso de atualização (`fonte/novidade.js`): `monta.py` grava `versao.txt`; o jogo aberto compara e oferece a versão nova. Para anunciar outra novidade, troque o `id` e o texto de `NOVIDADE`.

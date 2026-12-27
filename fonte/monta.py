@@ -9,7 +9,7 @@ for j in tx+[js]: assert '</script' not in j
 g=set(re.findall(r"'([^']+)':'",le('historia/personagens.js').split('GLOSSARIO')[1]));u=set(re.findall(r'\[\[([A-Za-zÀ-ú][^\]|]+)',''.join(tx)));assert all(x in g or x.lower() in g for x in u),u-g
 # as fases do Hoje: toda aula e toda história, uma vez cada
 fa=le('historia/fases.js').split('window.FASES')[1];au=re.findall(r"^ ?'([^']+)':\{",le('historia/tutores.js'),re.M);P=[re.findall(r"'([^']+)'|(\d+)",l.split("',[",1)[1]) for l in fa.splitlines() if l.startswith("['")];ta=sorted(a for f in P for a,n in f if a);tn=sorted(int(n) for f in P for a,n in f if n)
-assert len(P)==14 and tn==list(range(1,49)),tn
+assert len(P)==16 and tn==list(range(1,61)),tn
 assert ta==sorted(set(ta)) and set(ta)==set(au),set(ta)^set(au)
 h=le('pagina.html').replace('/*CSS*/',le('letras.css')+le('estilo.css')+le('historia.css')).replace('/*TRES*/',le('three.min.js').replace('</script','<\\/script')).replace('<script>/*JOGO*/</script>',''.join('<script>%s</script>\n'%j for j in tx)+'<script>'+js+'</script>')
 # versão: muda só quando o jogo muda; o jogo aberto compara com versao.txt e oferece a atualização
