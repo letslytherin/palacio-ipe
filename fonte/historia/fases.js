@@ -14,5 +14,6 @@ window.FASES=[
 ['Sistemas e dados',['Internet e ferramentas',11,'Dados e inteligência artificial',33,'O depósito de dados',23]],
 ['Reta final',['O combinado dos bancos',12,'Sistemas, matrizes e determinantes',21,'Ortografia e crase',20]],
 /* o progresso guarda o número da fase: fase nova sempre no fim */
-['Setor de Vendas',['Quem disputa o cliente',37,'Atacar, defender ou seguir',38,39,40,'Identidade, imagem e marca',41,'O plano da empresa',42]]
+['Setor de Vendas',['Quem disputa o cliente',37,'Atacar, defender ou seguir',38,39,40,'Identidade, imagem e marca',41,'O plano da empresa',42]],
+['Setor de Vendas, parte 2',['Dividir o mercado',43,'Serviço e valor',44,45,46,47,'Negociar',48]]
 ];
