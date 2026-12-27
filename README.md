@@ -6,7 +6,7 @@ Jogo de estudo em 3D para Escriturário (Agente Comercial), com base no edital d
 - São 12 expedientes com 4 finais e 16 Casos do Palácio, quatro em cada sala, mais 8 Missões do Edital, 6 missões do Setor de Vendas e ainda 40 questões só de treino: 382 questões criadas para treino.
 - Setor de Vendas (`fonte/vendas.js`, missões 37 a 42): fica no Salão do Atendimento e só trata de Vendas e Negociação, com foco em termos parecidos. Tem o jogo “Qual é qual?”, resumo e aulas.
 - Aviso de atualização (`fonte/novidade.js`): `monta.py` grava `versao.txt`; o jogo aberto compara e oferece a versão nova. Para anunciar outra novidade, troque o `id` e o texto de `NOVIDADE`.
-- Questões de provas reais nunca entram neste repositório: ficam em um arquivo particular, carregado no aparelho.
+- Questões de provas reais nunca entram neste repositório: ficam em um arquivo particular. `provas.bin` é esse arquivo cifrado (AES-GCM); só abre com o código do link particular, que não está aqui.
 - Hoje: o que fazer em cada dia, na ordem, conforme o tempo (15 min, 30 min ou 1 hora). São 13 fases (`fonte/historia/fases.js`), com aula antes de cada história e cinco questões no fim. A ordem é sugestão do jogo, não do edital, e nada fica trancado.
 - Três erros no mesmo tema chamam um tutor, com aula curta. São 47 aulas.
 - As missões têm escolhas de conduta, com advertência, suspensão e demissão. As faltas vêm do art. 482 da CLT.
