@@ -12,5 +12,7 @@ window.FASES=[
 ['Moeda, juros e câmbio',['Moeda e política monetária','Orçamento do governo',9,'Câmbio e dinheiro entre bancos',28,'O dinheiro que se multiplica',24]],
 ['Direitos de quem compra',['Direitos do consumidor','Pronomes',10,'Medir o cliente',14,'Contagem e conjuntos',34]],
 ['Sistemas e dados',['Internet e ferramentas',11,'Dados e inteligência artificial',33,'O depósito de dados',23]],
-['Reta final',['O combinado dos bancos',12,'Sistemas, matrizes e determinantes',21,'Ortografia e crase',20]]
+['Reta final',['O combinado dos bancos',12,'Sistemas, matrizes e determinantes',21,'Ortografia e crase',20]],
+/* o progresso guarda o número da fase: fase nova sempre no fim */
+['Setor de Vendas',['Quem disputa o cliente',37,'Atacar, defender ou seguir',38,39,40,'Identidade, imagem e marca',41,'O plano da empresa',42]]
 ];
